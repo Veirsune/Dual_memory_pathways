@@ -1,0 +1,22 @@
+{
+  "task": "gesture",
+  "family": "gdsm",
+  "seed": 42,
+  "data_sha256": "4b250cff2300bc24f9296094db1766e1294fe579053eee1766a984011ac3a91c",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 901,
+  "valid": 176,
+  "test": 264,
+  "parameters": 1166375,
+  "microbatch": 8,
+  "gpu": "Tesla T4",
+  "torch": "2.0.0+cu118",
+  "epochs": 200,
+  "best_epoch": 29,
+  "best_validation_correct": 158,
+  "test_correct": {
+    "clean": 229
+  },
+  "best_sha256": "8905db91d0d8a1eb7ecbe30c141db4ebdfa15b34a7e523ebd21825fee79a398f",
+  "predictions_sha256": "3dda6318427cfb3fc71d1a951a98ff206f60e26d8d44d509d7878ad32b47b0c8"
+}

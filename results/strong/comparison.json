@@ -1,0 +1,93 @@
+{
+  "n": 2264,
+  "seed": 201,
+  "params": {
+    "dmp30": 45858,
+    "single_gate30": 49050,
+    "dual_rank1_15_15": 47850
+  },
+  "official_hits": {
+    "dmp30": 2082,
+    "single_gate30": 2070,
+    "dual_rank1_15_15": 2025
+  },
+  "paired": {
+    "dual_rank1_15_15 minus single_gate30": {
+      "all": {
+        "n": 2264,
+        "only_first": 68,
+        "only_second": 113,
+        "net": -45,
+        "delta_pp": -1.9876325088339222
+      },
+      "held_out_speaker_4": {
+        "n": 900,
+        "only_first": 43,
+        "only_second": 44,
+        "net": -1,
+        "delta_pp": -0.1111111111111111
+      },
+      "held_out_speaker_5": {
+        "n": 940,
+        "only_first": 19,
+        "only_second": 65,
+        "net": -46,
+        "delta_pp": -4.8936170212765955
+      }
+    },
+    "dual_rank1_15_15 minus dmp30": {
+      "all": {
+        "n": 2264,
+        "only_first": 44,
+        "only_second": 101,
+        "net": -57,
+        "delta_pp": -2.5176678445229683
+      },
+      "held_out_speaker_4": {
+        "n": 900,
+        "only_first": 17,
+        "only_second": 52,
+        "net": -35,
+        "delta_pp": -3.888888888888889
+      },
+      "held_out_speaker_5": {
+        "n": 940,
+        "only_first": 20,
+        "only_second": 46,
+        "net": -26,
+        "delta_pp": -2.765957446808511
+      }
+    },
+    "single_gate30 minus dmp30": {
+      "all": {
+        "n": 2264,
+        "only_first": 68,
+        "only_second": 80,
+        "net": -12,
+        "delta_pp": -0.5300353356890459
+      },
+      "held_out_speaker_4": {
+        "n": 900,
+        "only_first": 20,
+        "only_second": 54,
+        "net": -34,
+        "delta_pp": -3.7777777777777777
+      },
+      "held_out_speaker_5": {
+        "n": 940,
+        "only_first": 42,
+        "only_second": 22,
+        "net": 20,
+        "delta_pp": 2.127659574468085
+      }
+    }
+  },
+  "weights_sha256": {
+    "dmp30": "f528d72e446016def83f4d98a699640bf06c61cabc5e3453e04ac7a6dbe6d1e2",
+    "single_gate30": "f496c2e36253e8402ff50b64ff60963be22e1aa23e24973188c4573a46469e26",
+    "dual_rank1_15_15": "93631aaaf990663ce7275748856fc8befe32d47a78da3515b0c1ce52179e3a88"
+  },
+  "archived_dmp_prediction_replay_differences": 0,
+  "current_cpu_baseline_replay_hits": 2082,
+  "identical_training_streams": true
+}

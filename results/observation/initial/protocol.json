@@ -1,0 +1,79 @@
+{
+  "version": "spring-v1",
+  "objective": "Can separate candidate and stable memory improve causal state estimation through missing sensor observations?",
+  "status": "locked_before_formal_training_and_test_evaluation",
+  "source": "ALRhub/rkn_share/tests/spring_damper/SpringDamper.py",
+  "benchmark_scope": "adapted public filtering sanity task; not the ICML image benchmark",
+  "epochs": 80,
+  "batch": 128,
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "optimizer": "AdamW; cosine schedule; global gradient norm 1",
+  "initial_seed": 42,
+  "selection": "lowest validation standardized all-step MSE; never select using test",
+  "arms": [
+    "dmp30",
+    "single30",
+    "dual30",
+    "single60",
+    "gru64",
+    "rkn30"
+  ],
+  "training_samples": 4096,
+  "validation_samples": 512,
+  "test_samples": 1024,
+  "sequence_steps": 128,
+  "targets": [
+    "x",
+    "y",
+    "vx",
+    "vy"
+  ],
+  "training_mass": "half mass100, half Uniform60..160; no mass provided to neural networks",
+  "training_gaps": [
+    0,
+    8,
+    16,
+    32
+  ],
+  "training_gap_start": [
+    40,
+    56
+  ],
+  "test_gaps": [
+    0,
+    8,
+    16,
+    32,
+    64
+  ],
+  "test_gap_start": 40,
+  "shift_test": "previously unseen physical mass change at step80",
+  "shared_inputs": "sign-split observed position, validity, elapsed missing steps divided by constant32",
+  "supervision": "all-frame standardized true state MSE; no gate labels or state-specific auxiliary losses",
+  "snn": {
+    "hidden": [
+      128,
+      128
+    ],
+    "lmu_horizon": 64,
+    "drive": "scalar for every arm",
+    "gate": "same 10-feature causal gate and EMA for single/dual; no forced-empty closure",
+    "stable_write": "identity from previous candidate",
+    "readout": "four-dimensional causal EMA with rho0.8, zero initial state",
+    "initialization": "label-free current calibration on first128 training inputs: shift common W_x bias so 80th current percentile equals threshold1; same reference biases copied to all SNNs"
+  },
+  "reference": "nominal-parameter Kalman and oracle-parameter Kalman; oracle given true mass is labeled separately",
+  "primary_metrics": [
+    "missing interval position RMSE",
+    "missing interval velocity RMSE",
+    "first 8 recovered frames RMSE",
+    "no-gap RMSE"
+  ],
+  "mechanism_diagnostics": [
+    "single60 capacity control",
+    "clear stable state once at gap start",
+    "freeze stable state on recovery"
+  ],
+  "decision": "Do not tune gates or loss weights against test. Use seed42 as screening; repeat key arms with independent seeds if a structural advantage merits confirmation. If references learn but SNN arms do not, examine representation and transition assumptions before expanding tasks."
+}

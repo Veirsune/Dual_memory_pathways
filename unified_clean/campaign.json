@@ -1,0 +1,6 @@
+{
+  "active_seeds": [42],
+  "expected_fits": 15,
+  "scope": "One predeclared initialization per architecture and task. All five tasks, all three architectures, 200 clean epochs each. No between-seed error bars.",
+  "checkpoint_compatibility": "The immutable training protocol records the originally available seed IDs. Only active_seeds are scheduled or included in the current report."
+}

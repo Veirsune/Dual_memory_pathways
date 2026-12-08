@@ -1,0 +1,22 @@
+{
+  "task": "psmnist",
+  "family": "fsnn",
+  "seed": 42,
+  "data_sha256": "297ae20055ea8ecccaae559ace2138923069518c0327ad1c832f0c323fd65b14",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 54000,
+  "valid": 6000,
+  "test": 10000,
+  "parameters": 68874,
+  "microbatch": 64,
+  "gpu": "Tesla T4",
+  "torch": "2.0.0+cu118",
+  "epochs": 200,
+  "best_epoch": 192,
+  "best_validation_correct": 2716,
+  "test_correct": {
+    "clean": 4663
+  },
+  "best_sha256": "3e3807119a61cc348d9794649d73fa4c63d9e75a2ce744b67c9cc0b93247ac06",
+  "predictions_sha256": "ee7a845f57585d9f4fdd302276641bd4afb52e030c46e2b93b0f6bcac730147e"
+}

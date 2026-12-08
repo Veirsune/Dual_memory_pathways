@@ -1,0 +1,402 @@
+[
+  {
+    "epoch": 1,
+    "validation": 0.3181862297867973,
+    "order_hash": "767977f25426eb141424dc263aca4b005079cb89a826f970cdd5fe2f482be577"
+  },
+  {
+    "epoch": 2,
+    "validation": 0.47549206796723986,
+    "order_hash": "e3f6d3493b104cd711b908534a297fc08b26820e052b2e2bdc5e05349d013943"
+  },
+  {
+    "epoch": 3,
+    "validation": 0.5436136939343011,
+    "order_hash": "80aa6fdbb725faa898fb830e01ea64814f6b2f794a8798085a4077f8a2dabee9"
+  },
+  {
+    "epoch": 4,
+    "validation": 0.5421423668289336,
+    "order_hash": "bbc975bf389936735c8aa859182afd734ebb653ae5b22fcad16915ef8126fb69"
+  },
+  {
+    "epoch": 5,
+    "validation": 0.5769181326742845,
+    "order_hash": "aa37b8178bc18f59335838252c0bf0ec2cedd54f75e5d490ff676bfc93a757e0"
+  },
+  {
+    "epoch": 6,
+    "validation": 0.5628240048549822,
+    "order_hash": "18dc76caed2bbd3fa225278f467a6846ec1503d4155b47e7f7e08066bb06f64d"
+  },
+  {
+    "epoch": 7,
+    "validation": 0.5925966602223379,
+    "order_hash": "49eb3e20236dfa74f7d2a99e15d070c44cfa18d797b7a7dc5e6c54a07e8ac954"
+  },
+  {
+    "epoch": 8,
+    "validation": 0.5977653189079555,
+    "order_hash": "1b6c32d290b9f84449fa562f98a1051b12bb4cbf684fe36e7c77a0fd6d1ba22b"
+  },
+  {
+    "epoch": 9,
+    "validation": 0.6003961798716292,
+    "order_hash": "8b69a565e6914115419e21cd31e95db91d78e74ae3f914cdb0c6369f10aa968c"
+  },
+  {
+    "epoch": 10,
+    "validation": 0.6165569040919735,
+    "order_hash": "198089cfc89e7e2fa7892144ac442bc85e4a0820ec60d7743af2be86c713af78"
+  },
+  {
+    "epoch": 11,
+    "validation": 0.5959104394201454,
+    "order_hash": "5660615c14ba92468286fbd6b2f99f4f346e6a0fe5d03211f12ad16ab18a2dcc"
+  },
+  {
+    "epoch": 12,
+    "validation": 0.5984526019336752,
+    "order_hash": "f5a028522bf4965351dddb3bd8937fd5cc086929d454aaf467b340df09bb0ce5"
+  },
+  {
+    "epoch": 13,
+    "validation": 0.5706212685445772,
+    "order_hash": "0da6afa9b8c3b77e76c48e939f94fd48f3bfab55184e4b12f82e6e0fb7fd6573"
+  },
+  {
+    "epoch": 14,
+    "validation": 0.5646325292752947,
+    "order_hash": "8e6b81b2308f44a1b40b7ab71a09bce786a7bc7f9d4d0532f75c12571e041e97"
+  },
+  {
+    "epoch": 15,
+    "validation": 0.5585791322394139,
+    "order_hash": "0c858bb0e3dab90e0afacf97d35cf91d47d708c7fceefeaf3ed145c81bdd69da"
+  },
+  {
+    "epoch": 16,
+    "validation": 0.5637564224229996,
+    "order_hash": "36de9714e984cdfb03330596299b7c46195df32fbd550a633a0c8a971920488c"
+  },
+  {
+    "epoch": 17,
+    "validation": 0.5363600282548162,
+    "order_hash": "781d01d9d64d222fa20b8c489d4ed91033835ab0002d3f569f306f09089b91e9"
+  },
+  {
+    "epoch": 18,
+    "validation": 0.5360543555244961,
+    "order_hash": "864366bb7d5f766fa465497520616f4a67a57501ffc97ea47ab4ee6f23943921"
+  },
+  {
+    "epoch": 19,
+    "validation": 0.5491008647034664,
+    "order_hash": "87104d5ed24a088f2ca929fd9de49f6b52b03b422ce89d18361bb9aac6f893ef"
+  },
+  {
+    "epoch": 20,
+    "validation": 0.5182469180451823,
+    "order_hash": "c4355123fff5f06b12820f92ccef8639ce203bef4684ffc3bb06a3cc7d2a8e99"
+  },
+  {
+    "epoch": 21,
+    "validation": 0.5124271207315869,
+    "order_hash": "2dc5a889d654ce7522b81825c5dc967d38eee15a6fd054ca70a0277f398e46bf"
+  },
+  {
+    "epoch": 22,
+    "validation": 0.4989521655722189,
+    "order_hash": "55c00a5f8d97e6e348faf351b9a1bcc82cf49bbf67c48cf171291ea3c112a91c"
+  },
+  {
+    "epoch": 23,
+    "validation": 0.4909231657792179,
+    "order_hash": "2da82ca17d3bd3dbfffb01494f18c07472ffe1fc6ee1724de20008b48291dcaa"
+  },
+  {
+    "epoch": 24,
+    "validation": 0.5055456001252979,
+    "order_hash": "678854a695e7c52800ce75bdd570b67a78a693cdcd4719e5ac86df92670b2bb4"
+  },
+  {
+    "epoch": 25,
+    "validation": 0.4751014240245348,
+    "order_hash": "a5055b1346c12800eba6b7d972c487235b6b51c8c0a1c9d80f9baf52cd818844"
+  },
+  {
+    "epoch": 26,
+    "validation": 0.47817129474509695,
+    "order_hash": "473fc5ef1c9974ae7cd733e8c7fcf716e62d17c666842f1bbd2636d2023473ae"
+  },
+  {
+    "epoch": 27,
+    "validation": 0.46168355445400205,
+    "order_hash": "59dd48a03b72720e3b3465f178aeb897df2879f3e681ce607974d6908769077e"
+  },
+  {
+    "epoch": 28,
+    "validation": 0.4690305187797071,
+    "order_hash": "c1a5cf26d4fc514d98525df12e24164064a1f1eecd49cf5b2fdb303a344b9b1c"
+  },
+  {
+    "epoch": 29,
+    "validation": 0.4740641533732443,
+    "order_hash": "a07a63edd67cb111cc037623894d2cac761e00fb0710ece836c9fab8b1b030a2"
+  },
+  {
+    "epoch": 30,
+    "validation": 0.45808180690522976,
+    "order_hash": "d3b1eefe77442f04c455a12df50333786b8727f1f6933763cec28abce6cf978c"
+  },
+  {
+    "epoch": 31,
+    "validation": 0.47382294223911414,
+    "order_hash": "07ebb97a78c89e20e4be946f80e88359116643e5cfceca0d10ca75a9a0f867c8"
+  },
+  {
+    "epoch": 32,
+    "validation": 0.46279181917608114,
+    "order_hash": "cd420a6b8a085a5e69598fdf9abaa29de24b38676691448de6a3e0018924c6d1"
+  },
+  {
+    "epoch": 33,
+    "validation": 0.4512116739911466,
+    "order_hash": "2710d6f326fbd93822b35dcd5c474bb91e912038d76522b2e2e2cef687cec964"
+  },
+  {
+    "epoch": 34,
+    "validation": 0.46345851411744265,
+    "order_hash": "5866acad5d5ca9972ea99b4428ba1015b7ef49c8bef366543791349017f752d6"
+  },
+  {
+    "epoch": 35,
+    "validation": 0.47945926136976225,
+    "order_hash": "1cde52b54dee690689da6fba56462ba636e115e05110eb33db7758bf1d71f280"
+  },
+  {
+    "epoch": 36,
+    "validation": 0.4593370817313404,
+    "order_hash": "17f96a722ecedc46481f0d7f3110ce9f2955acfcfeddbbc823a8448abdb96bc3"
+  },
+  {
+    "epoch": 37,
+    "validation": 0.4570170233541656,
+    "order_hash": "dca8bbd2145084bb01c5c65e3642c5edc013853092710b9094eba145f7c03d4d"
+  },
+  {
+    "epoch": 38,
+    "validation": 0.4704243389567281,
+    "order_hash": "0746bf1f0f5ffdfb1a1d49769755ce7e2fe861fe193e8c7116d9876eeace0a8d"
+  },
+  {
+    "epoch": 39,
+    "validation": 0.463768012170726,
+    "order_hash": "38e551068fe618a239e5dcd794489a20e9be71f2400da1ea1459e030ed21ac0b"
+  },
+  {
+    "epoch": 40,
+    "validation": 0.4516552250929887,
+    "order_hash": "48936798ed3ac1d31a9a98f5ef58306c2411b70c2143095328f85588c407ccd4"
+  },
+  {
+    "epoch": 41,
+    "validation": 0.45148600849872983,
+    "order_hash": "82d6e835165ec7d0d18ce0d8e8be2feb02abc5c52749f8a3b359609490dabf27"
+  },
+  {
+    "epoch": 42,
+    "validation": 0.4329047179924831,
+    "order_hash": "39ae4e09f3979ea224ba9394bb59f928bef9a9aae5546861c4184534b3b013cb"
+  },
+  {
+    "epoch": 43,
+    "validation": 0.44159693070209705,
+    "order_hash": "ddcd6b17ac19e06732a986109f9edde38e961331e3b1a427f6a7781f272c8826"
+  },
+  {
+    "epoch": 44,
+    "validation": 0.44363253217861676,
+    "order_hash": "bc50500faf1ab1440dc60ab1c54cfa3704ec67b52762458de7cbd9e63c5f3c8a"
+  },
+  {
+    "epoch": 45,
+    "validation": 0.4456848964165316,
+    "order_hash": "5feee17ea53eca0e9f50b3b7aa373773649cda3e37b645bf212699bcbe2bcc03"
+  },
+  {
+    "epoch": 46,
+    "validation": 0.4444688949061764,
+    "order_hash": "d11297752ef50159e3a4e50d3cac69ac2e8897349e4fca0ba86ae1be5048f83f"
+  },
+  {
+    "epoch": 47,
+    "validation": 0.4328272797237795,
+    "order_hash": "279930346cefef913de66bdcba6a54f5c69ae9db493ddee4829b04bcc11b36a7"
+  },
+  {
+    "epoch": 48,
+    "validation": 0.4430984582418329,
+    "order_hash": "600f19eb9bfbf84005fc9ba940d14e8d698457281084259a24e2da488185dccf"
+  },
+  {
+    "epoch": 49,
+    "validation": 0.44239109717481656,
+    "order_hash": "dde490ee3494f66a060711b6808ef650f59d98d8e6573998bc8e7ba8ed0a5b63"
+  },
+  {
+    "epoch": 50,
+    "validation": 0.4445891277494656,
+    "order_hash": "1855a8e53365cab92c3eefdf1df4f2a52c5dce9b2f16e037f7d39b47e3a71f13"
+  },
+  {
+    "epoch": 51,
+    "validation": 0.4315814799283931,
+    "order_hash": "c7b0ef6718de0b157ce5867794e28287cc1cfa8d54f1bdf8d830afd9fe5d8de1"
+  },
+  {
+    "epoch": 52,
+    "validation": 0.44010487819308536,
+    "order_hash": "7acb1d956a305e9beaee8eedff27c5f07e21ec5cabe926ce4b4761ad19c86011"
+  },
+  {
+    "epoch": 53,
+    "validation": 0.44485628242010256,
+    "order_hash": "3a8ff45b304f8597167c80705091a181830941bb162bb2fb5860b113ad8d5a1c"
+  },
+  {
+    "epoch": 54,
+    "validation": 0.44148617288953207,
+    "order_hash": "254861e2c0b6d6824c7ad998b0c69e97807997bd07321bea21286783e29be8a2"
+  },
+  {
+    "epoch": 55,
+    "validation": 0.4391333344371188,
+    "order_hash": "4a048680aadb50cab8020289072b4c726d17558aec64b75afae052277ca1f2c5"
+  },
+  {
+    "epoch": 56,
+    "validation": 0.45286642042833886,
+    "order_hash": "d93dcddaf2d60995baf7c8d44ae9550b91c161dd13807dfb60fd6d7658d03c41"
+  },
+  {
+    "epoch": 57,
+    "validation": 0.44166377576874866,
+    "order_hash": "79fd874321d28fc3dd74653c182aa7285e87da0d9177061cc4355b73f9962ead"
+  },
+  {
+    "epoch": 58,
+    "validation": 0.43075675991457013,
+    "order_hash": "a64481ab2a5102bbc984755a3d5d4797e58cc81414134c910dc9bab2512f46e2"
+  },
+  {
+    "epoch": 59,
+    "validation": 0.43375106579382866,
+    "order_hash": "24ef516d7f48d6a1e2239fca5f15e3ca800a5e2d858d2490fae60cbb81b1768f"
+  },
+  {
+    "epoch": 60,
+    "validation": 0.4438335087619905,
+    "order_hash": "62e914fff780b8d910b066ca04859f5e0a7ba6a9506d29771a8b074e0185bc36"
+  },
+  {
+    "epoch": 61,
+    "validation": 0.42594928037632074,
+    "order_hash": "f2519defe2491b0d2e5570978a8ee86b216aa6964fa4e3cb5f8972a0f2c378af"
+  },
+  {
+    "epoch": 62,
+    "validation": 0.4393400097708557,
+    "order_hash": "2f87840500158515bb3a003c70188268a9b21a0d30475deb0a39a8884c83c849"
+  },
+  {
+    "epoch": 63,
+    "validation": 0.41884620491082014,
+    "order_hash": "b45798a2eaa504a7dfb2f1420a1de5402fe123d5e5308b17e86a8bccda1a943f"
+  },
+  {
+    "epoch": 64,
+    "validation": 0.42241255350940227,
+    "order_hash": "cd62d4ee4f12508ac285928501b401e4a0b1afe4352114bde3d39c01aaffa790"
+  },
+  {
+    "epoch": 65,
+    "validation": 0.42660761845828576,
+    "order_hash": "653eb3b0b411867fc9d694980b3d963d262d20ac00cc33a19e17eff2edea64fa"
+  },
+  {
+    "epoch": 66,
+    "validation": 0.4309761274737285,
+    "order_hash": "353f70041a326b30c807f4c9c76574525187bd654004682c009937165c1b2cdd"
+  },
+  {
+    "epoch": 67,
+    "validation": 0.41855371483194237,
+    "order_hash": "20252fda2f472e28fdb26cdae7c6a705c5721e98f7f6f353fd97a4b106fff4a9"
+  },
+  {
+    "epoch": 68,
+    "validation": 0.4222961459890763,
+    "order_hash": "d8426d203da626dc1669e0813965808d0f5978b6f959e43311c7a5fd7508d5b8"
+  },
+  {
+    "epoch": 69,
+    "validation": 0.41426045678514994,
+    "order_hash": "3cde1eb880590305e5a7dc69cd7f0d192f6c4b74fbdaaa52e5827cf3f088880a"
+  },
+  {
+    "epoch": 70,
+    "validation": 0.414400963840144,
+    "order_hash": "ac1da079a97721e93f91ac06cf7a9f65d5594efe39492d10d9a43a69b9d9aeb1"
+  },
+  {
+    "epoch": 71,
+    "validation": 0.4188159554338497,
+    "order_hash": "0934d40966d33d34cbfe7f29f63b22eb824c84df8d3f7e62a6ef270a179d3f43"
+  },
+  {
+    "epoch": 72,
+    "validation": 0.4198026533538627,
+    "order_hash": "8df2f2c8795675531f8d58dbcbfeaf19e94f4c9d554f8be6aa7d51d7a62eef15"
+  },
+  {
+    "epoch": 73,
+    "validation": 0.4185805901778889,
+    "order_hash": "9bd7e271d6ece2fe5dd11ee664c1e52c1fbd0d2ea79cbacf07694838a08db747"
+  },
+  {
+    "epoch": 74,
+    "validation": 0.40640968761667234,
+    "order_hash": "aa18b5d008839ab7a7d29a573362747f863b46840da016f86ef0a5a08ccca318"
+  },
+  {
+    "epoch": 75,
+    "validation": 0.4140840211198631,
+    "order_hash": "c06ff77cd714a10d59ada48f5cc96fe24225eff5637371e76ebbd7ea617abc72"
+  },
+  {
+    "epoch": 76,
+    "validation": 0.4178611940563191,
+    "order_hash": "c857292807563dc0af7c01ba96fd1d284839d520386da41046315440546a3ffa"
+  },
+  {
+    "epoch": 77,
+    "validation": 0.4264339684127978,
+    "order_hash": "83da125cc9986d4b0c205572524230dd1611e1e97521f902ce6f0c997f84ca1c"
+  },
+  {
+    "epoch": 78,
+    "validation": 0.42121552167753634,
+    "order_hash": "e16bfe3591b241c16949445b87481756205a216ea467eb85029e7e27aba3c3c2"
+  },
+  {
+    "epoch": 79,
+    "validation": 0.4288822535774028,
+    "order_hash": "0e1a140526251f34ace4af6cbf273df9f39c5e2043baa45a7b8aabdaf46f6a47"
+  },
+  {
+    "epoch": 80,
+    "validation": 0.41681860718696184,
+    "order_hash": "c38d68a68fae5384d851f0cdce78f540db9199947de15a6f1ff7617ed53f7b6b"
+  }
+]

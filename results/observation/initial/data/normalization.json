@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/ALRhub/rkn_share/blob/master/tests/spring_damper/SpringDamper.py",
+  "adaptation": "independent batch RNG; 128 steps; mixed episode masses; block observation loss",
+  "mean": [
+    -0.0037824846804142,
+    -0.0023156795650720596,
+    1.5693427485530265e-05,
+    7.840817852411419e-05
+  ],
+  "scale": [
+    0.7721006870269775,
+    0.7633096575737,
+    0.07624761760234833,
+    0.07554406672716141
+  ],
+  "obs_scale": [
+    0.7786204814910889,
+    0.7698355317115784
+  ],
+  "q": 0.0001,
+  "r": 0.010000000000000002,
+  "initial_covariance": [
+    0.25,
+    0.25,
+    0.0025,
+    0.0025
+  ]
+}

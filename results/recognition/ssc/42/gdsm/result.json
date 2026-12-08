@@ -1,0 +1,25 @@
+{
+  "task": "ssc",
+  "family": "gdsm",
+  "seed": 42,
+  "data_sha256": "54dc3f5db66631d4d9fab3c7a874554f0e412468c7076251edddd18b68003733",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 75466,
+  "valid": 9981,
+  "test": 20382,
+  "parameters": 142699,
+  "microbatch": 64,
+  "gpu": "Tesla T4",
+  "torch": "2.0.0+cu118",
+  "epochs": 200,
+  "best_epoch": 46,
+  "best_validation_correct": 7697,
+  "test_correct": {
+    "clean": 15366,
+    "simultaneous_noise": 2845,
+    "suffix_keep": 10418,
+    "suffix_clear": 8474
+  },
+  "best_sha256": "35a76b25dc0dcbbc4ae0df498d2a07d1d7abb47b5f3711f81e612ec6f2ad8024",
+  "predictions_sha256": "20beec5af8d87a281840fd51671058a6e0b81a391db22c31cdde8de296cff531"
+}

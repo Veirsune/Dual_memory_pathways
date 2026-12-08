@@ -1,0 +1,9 @@
+phase,drive,tail,n,single_before,dual_before,single_after,dual_after,common_before,both_after,single_only,dual_only,neither_after
+pre,scalar,silence80,2264,1061,287,364,150,173,1,34,25,113
+pre,scalar,noise80,2264,1061,287,69,100,173,0,4,0,169
+pre,vector,silence80,2264,582,346,221,156,126,18,39,15,54
+pre,vector,noise80,2264,582,346,109,101,126,1,1,1,123
+post,scalar,silence80,2264,1502,981,1152,544,767,216,299,69,183
+post,scalar,noise80,2264,1502,981,259,151,767,9,82,47,629
+post,vector,silence80,2264,1301,993,1005,488,713,197,258,50,208
+post,vector,noise80,2264,1301,993,324,142,713,6,140,18,549

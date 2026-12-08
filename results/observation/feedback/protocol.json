@@ -1,0 +1,103 @@
+{
+  "version": "feedback-v1",
+  "objective": "Can separate candidate and stable memory improve causal state estimation through missing sensor observations?",
+  "status": "locked_after_initial_structure_comparison_before_feedback_training",
+  "source": "ALRhub/rkn_share/tests/spring_damper/SpringDamper.py",
+  "benchmark_scope": "adapted public filtering sanity task; not the ICML image benchmark",
+  "epochs": 80,
+  "batch": 128,
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "optimizer": "AdamW; cosine schedule; global gradient norm 1",
+  "initial_seed": 42,
+  "selection": "lowest validation standardized all-step MSE; never select using test",
+  "arms": [
+    "feedback_stable",
+    "feedback_candidate"
+  ],
+  "training_samples": 4096,
+  "validation_samples": 512,
+  "test_samples": 1024,
+  "sequence_steps": 128,
+  "targets": [
+    "x",
+    "y",
+    "vx",
+    "vy"
+  ],
+  "training_mass": "half mass100, half Uniform60..160; no mass provided to neural networks",
+  "training_gaps": [
+    0,
+    8,
+    16,
+    32
+  ],
+  "training_gap_start": [
+    40,
+    56
+  ],
+  "test_gaps": [
+    0,
+    8,
+    16,
+    32,
+    64
+  ],
+  "test_gap_start": 40,
+  "shift_test": "previously unseen physical mass change at step80",
+  "shared_inputs": "sign-split observed position, validity, elapsed missing steps divided by constant32",
+  "supervision": "all-frame standardized true state MSE; no gate labels or state-specific auxiliary losses",
+  "snn": {
+    "hidden": [
+      128,
+      128
+    ],
+    "lmu_horizon": 64,
+    "drive": "scalar for every arm",
+    "gate": "same 10-feature causal gate and EMA for single/dual; no forced-empty closure",
+    "stable_write": "identity from previous candidate",
+    "readout": "four-dimensional causal EMA with rho0.8, zero initial state",
+    "initialization": "label-free current calibration on first128 training inputs: shift common W_x bias so 80th current percentile equals threshold1; same reference biases copied to all SNNs"
+  },
+  "reference": "nominal-parameter Kalman and oracle-parameter Kalman; oracle given true mass is labeled separately",
+  "primary_metrics": [
+    "missing interval position RMSE",
+    "missing interval velocity RMSE",
+    "first 8 recovered frames RMSE",
+    "no-gap RMSE"
+  ],
+  "mechanism_diagnostics": [
+    "single60 capacity control",
+    "clear stable state once at gap start",
+    "freeze stable state on recovery"
+  ],
+  "decision": "Compare both feedback sources at equal parameter/state counts, and with original baselines. If no useful gain, do not search feedback scales, gates or losses. If stable feedback improves average gap8/16/32 MSE at least5% over candidate feedback and single60 without >5% clean/recovery degradation on independent confirmation, repeat key comparisons with seeds43 and44. Otherwise report continuous effects and stop this structural branch.",
+  "hypothesis": "Does learned state evolution, and specifically stable-to-candidate feedback, improve interrupted prediction?",
+  "registered_utc": "2026-11-27T15:45:43.180386+00:00",
+  "initial_protocol_sha256": "49e60fe51bf5be2719dfee2f2d76eb910882385217bf2028bd6efc16f0c20eb3",
+  "equations": {
+    "candidate": "p_t=A p_prev+B u_t+C source_prev",
+    "stable": "m_t=(1-g)*m_prev+g*p_prev",
+    "C": "feedback_weight/d; initialized zero",
+    "source": [
+      "m_prev",
+      "p_prev"
+    ]
+  },
+  "added_parameters": 1800,
+  "persistent_state": 390,
+  "changes": "Only the feedback term; original gate, drive, readout, data, optimizer and 80-epoch budget retained",
+  "confirmation": {
+    "trajectory_seed": 271229,
+    "switch_seed": 271230,
+    "trajectories": 2048,
+    "gap_start": 40,
+    "gaps": [
+      0,
+      8,
+      16,
+      32,
+      64
+    ]
+  }
+}

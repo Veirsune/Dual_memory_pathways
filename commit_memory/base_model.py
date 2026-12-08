@@ -41,7 +41,8 @@ def selective_backward(gradient:torch.Tensor,u:torch.Tensor,g:torch.Tensor,A:tor
         difference=torch.nn.functional.linear(previous,A)+u[:,t]*B[:,0]-previous
         dg[:,t]=total*difference
         written=total*g[:,t]
-        du[:,t]=torch.sum(written*B[:,0],dim=-1,keepdim=True)
+        # Reduce only coordinates broadcast by a scalar drive.
+        du[:,t]=(written*B[:,0]).sum_to_size(u[:,t].shape)
         carry=total*(1-g[:,t])+torch.nn.functional.linear(written,A.t())
     return du,dg
 
@@ -78,6 +79,8 @@ class StreamCell(SpikingLMUFFTCell):
             nn.init.zeros_(self.gate.weight);nn.init.constant_(self.gate.bias,math.log(.95/.05))
         if variant in ('commit_dmp','dual_lmu_control'):
             self.read_m=nn.Linear(d,hidden,bias=False);nn.init.zeros_(self.read_m.weight)
+        if variant == 'commit_dmp':
+            self.stable_write = nn.Identity()
         if variant=='dual_lmu_control':self.drive_q=nn.Linear(inputs,1)
         self._kernels={};self.capture=False;self.trace={};self.gate_override=None;self.stream={}
 
@@ -114,7 +117,8 @@ class StreamCell(SpikingLMUFFTCell):
         else:p=self.candidate(u)
         current=self.W_x(x)+self.weight(p)
         if self.variant=='commit_dmp':
-            m=affine_scan(1-g,g*delay(p));current=current+self.read_m(m)
+            m = affine_scan(1 - g, g * self.stable_write(delay(p)))
+            current = current + self.read_m(m)
         elif self.variant=='dual_lmu_control':
             m=self.candidate(self.f_u(self.drive_q(x)));current=current+self.read_m(m)
         self.memory_for_aux=m if m is not None else p
@@ -147,7 +151,8 @@ class StreamCell(SpikingLMUFFTCell):
         p=s['p']+g*(proposal-s['p']) if self.variant=='instant_gate_dmp' else proposal
         current=self.W_x(x)+self.weight(p)
         if self.variant=='commit_dmp':
-            s['m']=(1-g)*s['m']+g*s['p'];current=current+self.read_m(s['m'])
+            s['m'] = (1 - g) * s['m'] + g * self.stable_write(s['p'])
+            current = current + self.read_m(s['m'])
         elif self.variant=='dual_lmu_control':
             s['m']=torch.nn.functional.linear(s['m'],self.A)+self.f_u(self.drive_q(x))*self.B[:,0]
             current=current+self.read_m(s['m'])

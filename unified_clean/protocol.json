@@ -1,0 +1,22 @@
+{
+  "seeds": [42, 43, 44, 45, 46],
+  "families": ["fsnn", "dmp", "gdsm"],
+  "epochs": 200,
+  "width": 256,
+  "slow_state_dimensions": {"fsnn": [], "dmp": [40], "gdsm": [20, 20]},
+  "objective": "Cross entropy on full-event mean scores, class label only",
+  "selection": "Highest clean whole-event validation accuracy evaluated each epoch, earliest tie",
+  "optimizer": "Adam, no weight decay; multiply learning rate by 0.5 every 80 epochs",
+  "training": "Random initialization, paired fast weights and classifier, identical sample order per task and seed, no augmentation, dropout, auxiliary losses, or mixed training",
+  "tasks": {
+    "shd": {"inputs": 140, "classes": 20, "steps": 100, "theta": 40, "batch": 128, "lr": 0.001, "n": [7243, 913, 2264]},
+    "ssc": {"inputs": 140, "classes": 35, "steps": 250, "theta": 40, "batch": 256, "lr": 0.01, "n": [75466, 9981, 20382]},
+    "gesture": {"classes": 11, "steps": 100, "theta": 300, "batch": 8, "lr": 0.001, "n": [901, 176, 264]},
+    "smnist": {"inputs": 1, "classes": 10, "steps": 784, "theta": 300, "batch": 256, "lr": 0.001, "n": [54000, 6000, 10000]},
+    "psmnist": {"inputs": 1, "classes": 10, "steps": 784, "theta": 300, "batch": 256, "lr": 0.005, "n": [54000, 6000, 10000]}
+  },
+  "split": "Official held-out tests; SHD speaker 0 held out from official TRAIN for validation, gesture subjects 1-19 / 20-23 / 24-29; MNIST stratified split seed 1701 and pixel permutation seed 1702",
+  "preprocessing": "Speech normalized first to last event, groups of five cochlear channels summed; gesture raw counts divided by 16 in model; serialized MNIST pixels normalized to [0,1]",
+  "ssc_noise": "Poisson 0.125 spikes per channel per frame, whole word, fixed noise shared across families and training seeds",
+  "ssc_midpoint": "Clean speech; single stable-state reset in both layers immediately after frame 125; score only frames 126-250; retain all other state"
+}

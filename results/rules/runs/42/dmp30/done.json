@@ -1,0 +1,10 @@
+{
+  "family": "dmp30",
+  "seed": 42,
+  "parameters": 26899,
+  "protocol": "749b2df4b98837d48d7502d9669fda45dc55068c8f2fd0e13cf46d4b0951f4e2",
+  "train_hash": "c4615beaf1d34ee28d99c80d5cb05371a45ca60a8ba273f84e0cd8de31d56a7c",
+  "epochs": 80,
+  "best_epoch": 25,
+  "loss": 0.1290750577015639
+}

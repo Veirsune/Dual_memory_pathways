@@ -1,0 +1,22 @@
+{
+  "task": "shd",
+  "family": "gdsm",
+  "seed": 42,
+  "data_sha256": "dc739b38a9220098bc9ba57564fa2b5812f392471f9b51c6baba57a33b42e1f1",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 7243,
+  "valid": 913,
+  "test": 2264,
+  "parameters": 138844,
+  "microbatch": 16,
+  "gpu": "CPU",
+  "torch": "2.0.0+cpu",
+  "epochs": 200,
+  "best_epoch": 26,
+  "best_validation_correct": 700,
+  "test_correct": {
+    "clean": 1926
+  },
+  "best_sha256": "af2d02e548761f57d08d0500b786618d802108215e598b6c8e199643b95e4c30",
+  "predictions_sha256": "58aadb092e5679f57aa79f62788c6a7cfbe6d7c72488100d263aa4301a79d3f4"
+}

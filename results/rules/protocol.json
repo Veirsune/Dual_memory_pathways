@@ -1,0 +1,58 @@
+{
+  "train": 4096,
+  "validation": 512,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 80,
+  "batch": 128,
+  "lr": 0.003,
+  "weight_decay": 0.0001,
+  "training": "From scratch. Class-balanced cross entropy over every query, including the first block. AdamW, cosine to lr/20, norm clip 1. Choose lowest independent validation weighted log loss. Common training order within seed.",
+  "registered_utc": "2026-11-28T05:56:14.760657+00:00",
+  "architecture": "Two 128-LIF layers. Identical signed write detectors, raw 15-bit observations and training-only prototype initialization where used. Every trainable comparison is trained from scratch. No test-time state clearing.",
+  "controls": {
+    "event_only": "No candidate. Current F+(1+F)*W_m m, F the ordinary fast input current, so m can directly drive and modulate neurons. Remove all candidate parameters.",
+    "static_event": "Replace the scalar-driven recurrent LMU by a trainable 30-dimensional ReLU of the current frame. Use exactly the full model candidate read, gain coupling and stable write. More trainable parameters than the full LMU model, no recurrent candidate.",
+    "prototype_hold": "Original scalar-driven LMU candidate and independent persistent signed event state. Both read into LIF via the unchanged additive and gain pathways.",
+    "prototype_recent": "Original candidate and identical signed writes but hold only current or preceding frame of writes in the stable branch.",
+    "dmp30": "Original standalone scalar-driven LMU, no persistent event bank.",
+    "gru64": "Conventional non-spiking GRU, 64 units."
+  },
+  "interpretation": "Candidate benefit is supported if the dual outperforms BOTH a compact persistent event-only model AND the higher-parameter static-feature control on the majority task. Conclude a robust benefit only if mean improvement >=10 points against each at in-range lag4, gap2, with same sign in all three seeds. Separately report stable contribution vs recent at lag16,gap2, same rule. Report ceiling and inconsistent or negative results.",
+  "rates": "Exact paired success requires all eight rule/cue/query combinations on one matched background. Also per-query accuracy, balanced accuracy, rule-pair and cue-pair correctness. Seeds 42/43/44 fixed. No tuning or fourth seed in response to results.",
+  "version": "candidate-evidence-v1",
+  "task": "evidence",
+  "families": [
+    "prototype_hold",
+    "event_only",
+    "static_event",
+    "prototype_recent",
+    "dmp30",
+    "gru64"
+  ],
+  "references": {},
+  "train_seed": 281511,
+  "validation_seed": 281512,
+  "training_code_seed": 281513,
+  "validation_code_seed": 281514,
+  "test_seed": 281515,
+  "test_code_seed": 281516,
+  "n_histories": 384,
+  "rule_ages": [
+    4,
+    16
+  ],
+  "gaps": [
+    0,
+    2,
+    6
+  ],
+  "natural_seed": 281517,
+  "natural_code_seed": 281518,
+  "n_natural": 512,
+  "conditions": "Two independently sampled rule blocks per stream, each 1-5 queries. Each local cue is the majority of five active A/B observations: 3:2 or 4:1, equiprobable, uniformly shuffled. Gap zero or two empty observations equiprobable. Query X/Y sampled independently. Only task response at query is supervised. Every observation lasts 3 frames. The largest trained rule age is 4 preceding answered queries.",
+  "tests": "Fresh natural streams with the training distribution plus 384 counterfactual backgrounds. Hard local test: same last two votes (one A and one B in randomized order), first three contain a two-to-one majority and are complemented in the other cue condition. Same filler and sensor nuisance across the eight variants. Cross short/long rule age (4/16) and local gap (0/2/6). Age16 and gap6 are unseen during training."
+}

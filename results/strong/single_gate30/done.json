@@ -1,0 +1,6 @@
+{
+  "family": "single_gate30",
+  "protocol_sha256": "5de22ef14b4a7c94e62fbffc0f1db2f46198a8c2ef28086d8ec788462293f4d7",
+  "train_parameters": 49050,
+  "epochs": 200
+}

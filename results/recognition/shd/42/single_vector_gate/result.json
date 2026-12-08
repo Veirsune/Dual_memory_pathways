@@ -1,0 +1,22 @@
+{
+  "task": "shd",
+  "family": "single_vector_gate",
+  "seed": 42,
+  "data_sha256": "dc739b38a9220098bc9ba57564fa2b5812f392471f9b51c6baba57a33b42e1f1",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 7243,
+  "valid": 913,
+  "test": 2264,
+  "parameters": 141324,
+  "microbatch": 16,
+  "gpu": "CPU",
+  "torch": "2.0.0+cpu",
+  "epochs": 200,
+  "best_epoch": 58,
+  "best_validation_correct": 712,
+  "test_correct": {
+    "clean": 1779
+  },
+  "best_sha256": "64f4f8a8bff3769f1f1f8d72188377771758f9dce348c9ebc5fa7974dd10997f",
+  "predictions_sha256": "bfbf7a279566d54f14acbf4f44a5a83e87ee6a5196d0f646d98416c6d900b929"
+}

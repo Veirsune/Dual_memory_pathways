@@ -1,0 +1,9 @@
+{
+  "families": [
+    "gdsm_scalar",
+    "single_scalar_gate"
+  ],
+  "primary_design_sha256": "29451d0083e1723b531f23c6e218cf0c791271698757113a30dd6de64b9fc446",
+  "status": "additional comparison registered after seeing clean gdsm_scalar and first three short-run results, before running these two short fits",
+  "reason": "The plain scalar dual model recovered clean vector accuracy. Determine whether simple scalar models also retain the delayed-readout gains under the exact same schedule."
+}

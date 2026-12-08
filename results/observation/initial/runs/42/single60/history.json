@@ -1,0 +1,562 @@
+[
+  {
+    "epoch": 1,
+    "train_mse": 0.6477585667744279,
+    "validation_mse": 0.4290064424276352,
+    "seconds": 8.269771622999997,
+    "order_hash": "f388e989c71e9c18627539e01b3d3e17b80491ac7e18256a3863f5acdaae5ad2"
+  },
+  {
+    "epoch": 2,
+    "train_mse": 0.39340936578810215,
+    "validation_mse": 0.333071805536747,
+    "seconds": 6.082245159999957,
+    "order_hash": "d207c9dab81c755e1680aa5761a671c89c207e9fd13f1755d4668e7eca037a91"
+  },
+  {
+    "epoch": 3,
+    "train_mse": 0.26858117105439305,
+    "validation_mse": 0.2307303212583065,
+    "seconds": 6.394732429999976,
+    "order_hash": "5ad4648aac713e41eaec384ec8bce6bdd8f6d2a330b1392a28324f01628fa4ce"
+  },
+  {
+    "epoch": 4,
+    "train_mse": 0.2183364313095808,
+    "validation_mse": 0.20237163826823235,
+    "seconds": 6.500448265000159,
+    "order_hash": "da21d6c3afa5c36d4134f706a67ff3b32e249e721b07010b1606736eea1a42ed"
+  },
+  {
+    "epoch": 5,
+    "train_mse": 0.19500330183655024,
+    "validation_mse": 0.1866808459162712,
+    "seconds": 6.317638864999935,
+    "order_hash": "b0a9687ddf4481ff1e9ee83b10520d8b7755760951b2e6ba02812152e8135352"
+  },
+  {
+    "epoch": 6,
+    "train_mse": 0.17842649528756738,
+    "validation_mse": 0.1709570810198784,
+    "seconds": 6.75288221400001,
+    "order_hash": "f208ae85d74bd6d244d21dd65383c43ba80da5bf2cf959ca93301c7797af2d05"
+  },
+  {
+    "epoch": 7,
+    "train_mse": 0.16594155272468925,
+    "validation_mse": 0.15935315564274788,
+    "seconds": 6.853714850000188,
+    "order_hash": "ea9ba349c0a661c968c2ecd1ed3d195beb24fb88fcb6310fd92bc3b2633fad01"
+  },
+  {
+    "epoch": 8,
+    "train_mse": 0.15600247820839286,
+    "validation_mse": 0.15033473819494247,
+    "seconds": 6.212107670000023,
+    "order_hash": "6848163ca278366613359da218a8b405384fcc5763f2f52e72d050ecd24c3bce"
+  },
+  {
+    "epoch": 9,
+    "train_mse": 0.14831567415967584,
+    "validation_mse": 0.14313235133886337,
+    "seconds": 6.603603851999878,
+    "order_hash": "0237b8eee1f36674f1b8ce6024879858787c95d09f96d63b74ef35c9e8cfa698"
+  },
+  {
+    "epoch": 10,
+    "train_mse": 0.1417587106116116,
+    "validation_mse": 0.13673049956560135,
+    "seconds": 6.7320641559999785,
+    "order_hash": "a3de6e7bf39e402c054bc34596db1fdf1ac2fa06862e05113d313e39cb6da7fc"
+  },
+  {
+    "epoch": 11,
+    "train_mse": 0.13567819586023688,
+    "validation_mse": 0.13227979093790054,
+    "seconds": 6.406039134000139,
+    "order_hash": "3cc4174a645b5145942bc4643497239815c6daa335709c48e7d9f9ecbcfea54b"
+  },
+  {
+    "epoch": 12,
+    "train_mse": 0.13058780413120985,
+    "validation_mse": 0.12718948535621166,
+    "seconds": 6.679147684999862,
+    "order_hash": "62e15a74394514bdbf3ec0352d1b7d2e9f85a86f5cb13a6f25ac71a21d797b1d"
+  },
+  {
+    "epoch": 13,
+    "train_mse": 0.1258217627182603,
+    "validation_mse": 0.1230186726897955,
+    "seconds": 6.224450931000092,
+    "order_hash": "bb5fb16602f35ba7138cb92e096402a94f87f9af482633b19d2a2c6c30ec87f3"
+  },
+  {
+    "epoch": 14,
+    "train_mse": 0.12265006056986749,
+    "validation_mse": 0.1201510950922966,
+    "seconds": 5.405373010999938,
+    "order_hash": "dc7ec9fbbceaaa113e8c7541b374b00e00ea6436a4e2fabe484dc3b4661f4acd"
+  },
+  {
+    "epoch": 15,
+    "train_mse": 0.11970818554982543,
+    "validation_mse": 0.11834619008004665,
+    "seconds": 6.604066355999976,
+    "order_hash": "76f90e63321a350480750166a93c319958fc5149ea49f2b9cf9918a5525532a0"
+  },
+  {
+    "epoch": 16,
+    "train_mse": 0.11697553121484816,
+    "validation_mse": 0.11697229743003845,
+    "seconds": 5.794968868000069,
+    "order_hash": "5794278a7cc4c201f67ac92c1494b6937893417f5a2370f8598ecf157613d13e"
+  },
+  {
+    "epoch": 17,
+    "train_mse": 0.11466290894895792,
+    "validation_mse": 0.1136835627257824,
+    "seconds": 5.562953165999943,
+    "order_hash": "3abfb986cc4d16041e425535fdef85727baf4639e13428452bf10cb82e02ec51"
+  },
+  {
+    "epoch": 18,
+    "train_mse": 0.11286933883093297,
+    "validation_mse": 0.11270708590745926,
+    "seconds": 5.626825757999995,
+    "order_hash": "9f88527c9341d6854b52fe15bce2212601547d167ae1cbb7575cd9ca89074c53"
+  },
+  {
+    "epoch": 19,
+    "train_mse": 0.11115517211146653,
+    "validation_mse": 0.11049540340900421,
+    "seconds": 5.911048692999884,
+    "order_hash": "ff9b0ef5c9dcf676ab60e4655f07253d0e4d7ad8b431e1f8fc9e3f3393396e17"
+  },
+  {
+    "epoch": 20,
+    "train_mse": 0.10989786428399384,
+    "validation_mse": 0.108902208507061,
+    "seconds": 6.683330086000069,
+    "order_hash": "5005500d096d548b56c3cad3747203057e2fa6bc88dbb8b77fcb21b8c3bc2258"
+  },
+  {
+    "epoch": 21,
+    "train_mse": 0.10866478434763849,
+    "validation_mse": 0.10763248056173325,
+    "seconds": 6.782024144999923,
+    "order_hash": "1c2ea0e418d184cd9c2cdab34e7dea66908a00785a261fb2b8aae019b860e0d7"
+  },
+  {
+    "epoch": 22,
+    "train_mse": 0.10741778346709907,
+    "validation_mse": 0.10658053867518902,
+    "seconds": 6.433560221999869,
+    "order_hash": "65c8a34a9256d1ba0a30b053e6a0b610ad8f2bfbaed6cee7baac404603d9e2e0"
+  },
+  {
+    "epoch": 23,
+    "train_mse": 0.10645098658278584,
+    "validation_mse": 0.10650549829006195,
+    "seconds": 7.132416790999969,
+    "order_hash": "bf2a63b610e007af626ff87b9726142a418a16859eeb42dc28f0c22674f1921d"
+  },
+  {
+    "epoch": 24,
+    "train_mse": 0.10531341098248959,
+    "validation_mse": 0.10454872436821461,
+    "seconds": 6.742061593000017,
+    "order_hash": "2dce2510bd7d468805e700de3866b5c86e8c93a29b8de2d5273bf0c4a17511e9"
+  },
+  {
+    "epoch": 25,
+    "train_mse": 0.104463403346017,
+    "validation_mse": 0.10411671176552773,
+    "seconds": 8.245882447999975,
+    "order_hash": "8b547db105e5f457bf7af44c66f077dca27fe9c02bbfcdee9f9ce796885d93eb"
+  },
+  {
+    "epoch": 26,
+    "train_mse": 0.10348494770005345,
+    "validation_mse": 0.10435277409851551,
+    "seconds": 8.150569284000085,
+    "order_hash": "abbcdd6dbddee3b1d52388143e5fed614ecf4e217c89d63314bae376079a6743"
+  },
+  {
+    "epoch": 27,
+    "train_mse": 0.10271246638149023,
+    "validation_mse": 0.10318847559392452,
+    "seconds": 7.888229200000069,
+    "order_hash": "726e8ea330b00bd1a967bac21cb47406b54065cd314308475d2ae2034506f669"
+  },
+  {
+    "epoch": 28,
+    "train_mse": 0.10193018894642591,
+    "validation_mse": 0.10263850912451744,
+    "seconds": 7.982853543999909,
+    "order_hash": "e2b11708520b89466b66b806124ea811e6da8fe6397708bd0192e39369de9d84"
+  },
+  {
+    "epoch": 29,
+    "train_mse": 0.10150251095183194,
+    "validation_mse": 0.10190263576805592,
+    "seconds": 8.054892954000024,
+    "order_hash": "357aa1212885f5bc466ad66a1b762682271f2c3fef333b1e2d37039530d3bca8"
+  },
+  {
+    "epoch": 30,
+    "train_mse": 0.10105154570192099,
+    "validation_mse": 0.10190567560493946,
+    "seconds": 8.451201759000014,
+    "order_hash": "fe1ad2ee48fb471f6f40c5d9e7196884e6beb7657ba94c3e44ae2c6c90f09130"
+  },
+  {
+    "epoch": 31,
+    "train_mse": 0.10032132547348738,
+    "validation_mse": 0.10074527561664581,
+    "seconds": 7.462979456000085,
+    "order_hash": "e1736d0a424e070f311aef615bab9053f74b929ae9c2dd0d9b45a1d1b2e81132"
+  },
+  {
+    "epoch": 32,
+    "train_mse": 0.09974680258892477,
+    "validation_mse": 0.10026191361248493,
+    "seconds": 7.403919999999744,
+    "order_hash": "afa07673a118fef51d087f3ec0a4df0278c4019310e9f1ee4638429fde1fcf35"
+  },
+  {
+    "epoch": 33,
+    "train_mse": 0.09934518160298467,
+    "validation_mse": 0.10019752383232117,
+    "seconds": 7.518362714999967,
+    "order_hash": "7475c900f4537e59a961e706c771e9bd4bcc7ec227650040e2eaa1318bf3c98a"
+  },
+  {
+    "epoch": 34,
+    "train_mse": 0.0991129158064723,
+    "validation_mse": 0.09966729022562504,
+    "seconds": 7.317764161000014,
+    "order_hash": "2ba875851fa8228288db5d82bcbaafd6153e3d75c91db52929b831cc62f05d6d"
+  },
+  {
+    "epoch": 35,
+    "train_mse": 0.09857858414761722,
+    "validation_mse": 0.10019986145198345,
+    "seconds": 7.384633892999773,
+    "order_hash": "f7eb1990615f290bcaf3ce0287bc9527728936b459006ba38737acb2e9f85e28"
+  },
+  {
+    "epoch": 36,
+    "train_mse": 0.09854106418788433,
+    "validation_mse": 0.09922479093074799,
+    "seconds": 7.321956148999561,
+    "order_hash": "af0a6ceaad1f14a235243e35df7b12ca3f2e8bd06dbb580ef5fdd60c9243f55d"
+  },
+  {
+    "epoch": 37,
+    "train_mse": 0.09779643779620528,
+    "validation_mse": 0.0991367045789957,
+    "seconds": 7.4052427550000175,
+    "order_hash": "598f94117f2b6bf743604f78de367514289ab1d5fac1b8dad717ea5e5245057a"
+  },
+  {
+    "epoch": 38,
+    "train_mse": 0.09762294101528823,
+    "validation_mse": 0.09851216338574886,
+    "seconds": 7.395597963,
+    "order_hash": "10781b6ece4ad85dbed86ed84faf5ea6863692ee6b0528fe314877a4d984e083"
+  },
+  {
+    "epoch": 39,
+    "train_mse": 0.09703897801227868,
+    "validation_mse": 0.09879722073674202,
+    "seconds": 8.375194147000002,
+    "order_hash": "9eff888a404628eb93dce5dec9c7f868c0c91766a8003c6963449bd36e58cccc"
+  },
+  {
+    "epoch": 40,
+    "train_mse": 0.09678914560936391,
+    "validation_mse": 0.09799676388502121,
+    "seconds": 7.3677257490003285,
+    "order_hash": "33f72d5258859a8efb07fd84d1e94b9504189b7baf5ac80aafbf19685fa627eb"
+  },
+  {
+    "epoch": 41,
+    "train_mse": 0.09642145037651062,
+    "validation_mse": 0.09866933524608612,
+    "seconds": 7.306660160999854,
+    "order_hash": "d61d2dd90052effb93023ded09712dc981818eedf285aa781ed9ebf2fb2cf40f"
+  },
+  {
+    "epoch": 42,
+    "train_mse": 0.0961892947088927,
+    "validation_mse": 0.09732667356729507,
+    "seconds": 7.066085357000247,
+    "order_hash": "b69d38e40b7045763e09b1a00769e4d96bac347b547df4aecdb184b42cf4ea0b"
+  },
+  {
+    "epoch": 43,
+    "train_mse": 0.09589789342135191,
+    "validation_mse": 0.09688221663236618,
+    "seconds": 7.156143722000252,
+    "order_hash": "07d377a3fdc551d08a920d41cacc33fd7731da5dff7c6021aa1b47421d1e61c3"
+  },
+  {
+    "epoch": 44,
+    "train_mse": 0.09563113609328866,
+    "validation_mse": 0.09730320237576962,
+    "seconds": 7.585059671999716,
+    "order_hash": "79b021631bc59d2a211f583c9ac73a666fdc876b101726d65de32b898d871bf4"
+  },
+  {
+    "epoch": 45,
+    "train_mse": 0.09550593420863152,
+    "validation_mse": 0.09650501795113087,
+    "seconds": 7.620992217999628,
+    "order_hash": "87c15c8516f4357208ad1b7c8ea14b79a8e945a3c5af56341070b95f17fba1e1"
+  },
+  {
+    "epoch": 46,
+    "train_mse": 0.09530915832147002,
+    "validation_mse": 0.09655677899718285,
+    "seconds": 7.533947720000015,
+    "order_hash": "5135fb088df2f9a89fe2b0f739f1ef8e584d935c32f2a60a21a882d4559d6e0d"
+  },
+  {
+    "epoch": 47,
+    "train_mse": 0.09499703953042626,
+    "validation_mse": 0.09644080139696598,
+    "seconds": 8.025000665999869,
+    "order_hash": "ca1fc2b3f8561d7fce5d8bad62044b3822db1d4e6f3dc3b9f017c9ad98e52549"
+  },
+  {
+    "epoch": 48,
+    "train_mse": 0.09479159233160317,
+    "validation_mse": 0.09640347212553024,
+    "seconds": 9.117112400000224,
+    "order_hash": "8e008a0dd3aa653ecbbad49461d353e7adfc2ecf83807cc360ec41b4f60df49a"
+  },
+  {
+    "epoch": 49,
+    "train_mse": 0.09456480736844242,
+    "validation_mse": 0.09563703089952469,
+    "seconds": 7.358758242000022,
+    "order_hash": "485a7f68120872336449e84f974b8d0d3948166cd21fd07915681080c3d03f36"
+  },
+  {
+    "epoch": 50,
+    "train_mse": 0.0945458805654198,
+    "validation_mse": 0.09537806361913681,
+    "seconds": 9.20200533599973,
+    "order_hash": "214c03ee805bd047f91b58db4f4affcd976579e081354920dbc3642a585108eb"
+  },
+  {
+    "epoch": 51,
+    "train_mse": 0.09435952850617468,
+    "validation_mse": 0.09526914358139038,
+    "seconds": 8.082094215000325,
+    "order_hash": "ae63a9c644d05bf09f9540cfa0f08cbcbea12c13eb4f39ad84642cc305c8955b"
+  },
+  {
+    "epoch": 52,
+    "train_mse": 0.09425580617971718,
+    "validation_mse": 0.09494101069867611,
+    "seconds": 10.502125715000147,
+    "order_hash": "e1564e628cb8bd0105ce7f649a58d17e44c180ff116cfc86f96283854dbec903"
+  },
+  {
+    "epoch": 53,
+    "train_mse": 0.093938993755728,
+    "validation_mse": 0.09479483217000961,
+    "seconds": 11.207963801000005,
+    "order_hash": "f28897850209985a0a1632b6517feeecdefa6a35dccb6c7ff85cc6f837a9b15f"
+  },
+  {
+    "epoch": 54,
+    "train_mse": 0.09373863600194454,
+    "validation_mse": 0.09486844390630722,
+    "seconds": 6.796064759999808,
+    "order_hash": "88c643b6c41394bcc10c440be5925b0c4c9049a5663da77a7954ce82048e1622"
+  },
+  {
+    "epoch": 55,
+    "train_mse": 0.09364566509611905,
+    "validation_mse": 0.09494347684085369,
+    "seconds": 7.968121238000094,
+    "order_hash": "9a88641a303b45668aea8f8b3fa8ce622a4ec96c23aca94fb38cf3a9027fbcb9"
+  },
+  {
+    "epoch": 56,
+    "train_mse": 0.09349906165152788,
+    "validation_mse": 0.09440339356660843,
+    "seconds": 7.471765558999778,
+    "order_hash": "ea02320456eb1a6071169f347a6e4459f2945746827c604cf3c7c94cde902388"
+  },
+  {
+    "epoch": 57,
+    "train_mse": 0.09324472374282777,
+    "validation_mse": 0.0942445658147335,
+    "seconds": 7.1907450349999635,
+    "order_hash": "80747b3e600b977d55e40c6c831a3210144c3acc304d40817a52c1d538c68587"
+  },
+  {
+    "epoch": 58,
+    "train_mse": 0.09320568270049989,
+    "validation_mse": 0.09429001621901989,
+    "seconds": 7.401332557999922,
+    "order_hash": "5a5b2a7c44c409712db0b6c1511e2eb1da361594dcb6ddb9f4efb80f37d4b61c"
+  },
+  {
+    "epoch": 59,
+    "train_mse": 0.09295745170675218,
+    "validation_mse": 0.09453193098306656,
+    "seconds": 7.299054458000228,
+    "order_hash": "ca8017516a2d572c2e44439b06227293b4460867e4310c9486e2c34e607c158d"
+  },
+  {
+    "epoch": 60,
+    "train_mse": 0.09293642779812217,
+    "validation_mse": 0.09431007876992226,
+    "seconds": 7.241147506000289,
+    "order_hash": "443bc356417ce7fc656b0a0bedba8ae40ecec1e633b2dccb2ff60ca67dde4013"
+  },
+  {
+    "epoch": 61,
+    "train_mse": 0.09297812869772315,
+    "validation_mse": 0.09451104141771793,
+    "seconds": 7.610411138000018,
+    "order_hash": "a02ec8bca0284100200affb74d73483dfeae9486fa5071b3ae9a1848d40d759e"
+  },
+  {
+    "epoch": 62,
+    "train_mse": 0.09281742805615067,
+    "validation_mse": 0.0940369963645935,
+    "seconds": 7.645973199999844,
+    "order_hash": "031853c5850ad542ce5ddcbd0b6dc5c207ec032853397ae65457c8baa95ded10"
+  },
+  {
+    "epoch": 63,
+    "train_mse": 0.09271663427352905,
+    "validation_mse": 0.09413444623351097,
+    "seconds": 16.695129825000095,
+    "order_hash": "683b93eba4fd7b3d3b68eab1ea6efe249e90bc35e20d1ae79e81f9ed3428affa"
+  },
+  {
+    "epoch": 64,
+    "train_mse": 0.09262633696198463,
+    "validation_mse": 0.09414729289710522,
+    "seconds": 8.20053001999986,
+    "order_hash": "1d6508708374ef156bd4001cd0ba8371d659cb0de658ad372cac0e95d7ff709c"
+  },
+  {
+    "epoch": 65,
+    "train_mse": 0.09259517840109766,
+    "validation_mse": 0.094028539955616,
+    "seconds": 6.4105506949999835,
+    "order_hash": "535913dae35f732ed65c315af330edc1a27faca4209986478dd9d062433320f1"
+  },
+  {
+    "epoch": 66,
+    "train_mse": 0.09252059319987893,
+    "validation_mse": 0.09395874105393887,
+    "seconds": 5.205267831000128,
+    "order_hash": "92346004173478b3d4cb45495a52b93a24f33f2053c654bb86d761e4eef384a8"
+  },
+  {
+    "epoch": 67,
+    "train_mse": 0.09239972359500825,
+    "validation_mse": 0.09393718838691711,
+    "seconds": 5.030077961999723,
+    "order_hash": "bdc8c8d00a042283cb94daf99fdfadfcdb9a836a9066eadbf6ed6f2fe1936348"
+  },
+  {
+    "epoch": 68,
+    "train_mse": 0.09234711294993758,
+    "validation_mse": 0.09398679994046688,
+    "seconds": 5.119890746999772,
+    "order_hash": "d267531719c5d459e682ce76a3b50463d8b648c6779b75964ea12d92cad114b6"
+  },
+  {
+    "epoch": 69,
+    "train_mse": 0.09242203272879124,
+    "validation_mse": 0.09385361894965172,
+    "seconds": 5.002331591999791,
+    "order_hash": "157c07805cea34fa8c17de3a5cc09a8efa54617fa5c928d6b836829b53a00eae"
+  },
+  {
+    "epoch": 70,
+    "train_mse": 0.09227598062716424,
+    "validation_mse": 0.09373501315712929,
+    "seconds": 4.9684825119998095,
+    "order_hash": "2897dc3ded4ed9614c83d307b4b48a9ec5fe311a9ec137fe966d680cdab0db35"
+  },
+  {
+    "epoch": 71,
+    "train_mse": 0.09224457456730306,
+    "validation_mse": 0.09355192258954048,
+    "seconds": 5.2307704939998985,
+    "order_hash": "4fb5bd97208c2cbecb2e889507896f03bce7fa85567b80761d9f906912369953"
+  },
+  {
+    "epoch": 72,
+    "train_mse": 0.09221738576889038,
+    "validation_mse": 0.09372043050825596,
+    "seconds": 5.484154988999762,
+    "order_hash": "e7f3838058e74ae377fd817661cb3a9332c332872998ad69a4a17767a59b81a8"
+  },
+  {
+    "epoch": 73,
+    "train_mse": 0.0922023206949234,
+    "validation_mse": 0.0939090047031641,
+    "seconds": 5.081161245000203,
+    "order_hash": "279003b99aab124e83b7ba24d3acb1bd1d75b95347c85dac6d1f6ae5f6761e84"
+  },
+  {
+    "epoch": 74,
+    "train_mse": 0.09214658103883266,
+    "validation_mse": 0.09375070221722126,
+    "seconds": 5.2080806349999875,
+    "order_hash": "28156b68d815d078eeb50df1466d595cef11fc512c2742243460e53f85741011"
+  },
+  {
+    "epoch": 75,
+    "train_mse": 0.09213834605179727,
+    "validation_mse": 0.0936608724296093,
+    "seconds": 4.973677193000185,
+    "order_hash": "62f2b6b6f283abc7dcf14fac8d9d693d9ea544bbe8ef5c405528457b5a2b0f5b"
+  },
+  {
+    "epoch": 76,
+    "train_mse": 0.09198922337964177,
+    "validation_mse": 0.09350839629769325,
+    "seconds": 4.957202959999904,
+    "order_hash": "2a8da409c94c64a5a3a25818d56c383e43631811432324c17c49de3268f8373d"
+  },
+  {
+    "epoch": 77,
+    "train_mse": 0.09204082377254963,
+    "validation_mse": 0.093696728348732,
+    "seconds": 4.810310149000088,
+    "order_hash": "f41a97a61e5346f1eea8b423d1b5be0d5e38f18363c5e6524189a938b2f98137"
+  },
+  {
+    "epoch": 78,
+    "train_mse": 0.09198404056951404,
+    "validation_mse": 0.09351574629545212,
+    "seconds": 4.8379342729999735,
+    "order_hash": "1382dfaf9fc5a3ae0678063332bbacfd9faab9dcc69cc5fac7607c316b00c127"
+  },
+  {
+    "epoch": 79,
+    "train_mse": 0.09199370513670146,
+    "validation_mse": 0.09367287717759609,
+    "seconds": 4.777197848000014,
+    "order_hash": "a724d9915d41b2f6fb1d5ac7f40bbb13444b9c8e18884b5b569d84ac50d1ecca"
+  },
+  {
+    "epoch": 80,
+    "train_mse": 0.09195603267289698,
+    "validation_mse": 0.09369774535298347,
+    "seconds": 5.934616098999868,
+    "order_hash": "953f96902aa434be1cd0f10c0a938100495c68a6faeec091f8a71857eaa10172"
+  }
+]

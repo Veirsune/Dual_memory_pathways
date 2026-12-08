@@ -1,0 +1,22 @@
+{
+  "task": "shd",
+  "family": "dmp30",
+  "seed": 42,
+  "data_sha256": "dc739b38a9220098bc9ba57564fa2b5812f392471f9b51c6baba57a33b42e1f1",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 7243,
+  "valid": 913,
+  "test": 2264,
+  "parameters": 123298,
+  "microbatch": 16,
+  "gpu": "CPU",
+  "torch": "2.0.0+cpu",
+  "epochs": 200,
+  "best_epoch": 56,
+  "best_validation_correct": 752,
+  "test_correct": {
+    "clean": 1897
+  },
+  "best_sha256": "26b88a195b82091a3c77abd17d44febd6765c433b72cb9dd0adc9a5b9ed3b5a2",
+  "predictions_sha256": "62378b59464c740e1e333fb769bc8fbe2994650877b2320e62f6d1b8a11c8629"
+}

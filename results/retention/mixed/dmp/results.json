@@ -1,0 +1,25 @@
+{
+  "family": "dmp",
+  "seed": 42,
+  "clean_sha256": "f6a3465d388ce07bb1d11966b82962b625ae7213aa89e734347e8d8a356d9304",
+  "mixed_design_sha256": "29451d0083e1723b531f23c6e218cf0c791271698757113a30dd6de64b9fc446",
+  "epochs": 12,
+  "official_test": 2264,
+  "metrics": {
+    "pre": {
+      "clean_whole": 1822,
+      "clean_last20": 453,
+      "silence80": 119,
+      "noise80": 105
+    },
+    "post": {
+      "clean_whole": 1879,
+      "clean_last20": 1119,
+      "silence80": 109,
+      "noise80": 116
+    }
+  },
+  "final_sha256": "cead25ea6e2a9fc3e2e52ed06d167ef81e0d7464d950ee7fc9ed25773fa8bd82",
+  "pre_sha256": "7711e34f4f8b6799940220791ae7a9dbf1fcadfdf5812beee8ac92901ee234be",
+  "post_sha256": "13a0e8f7f060b98ea768e4c94d02cd5aab8a74afad3bbcee101264a722f5d336"
+}

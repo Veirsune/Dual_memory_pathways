@@ -1,0 +1,146 @@
+[
+  {
+    "epoch": 1,
+    "loss": 3.626083677914135,
+    "examples": {
+      "clean0": 3627,
+      "silence20": 912,
+      "silence40": 896,
+      "noise20": 896,
+      "noise40": 912
+    },
+    "inputs_sha256": "9f010e6bd534d541b559d79af5015d22a97f4b0c7737f38831cb8f8ad87f76b9"
+  },
+  {
+    "epoch": 2,
+    "loss": 2.214651209436101,
+    "examples": {
+      "clean0": 3616,
+      "silence20": 907,
+      "silence40": 912,
+      "noise20": 912,
+      "noise40": 896
+    },
+    "inputs_sha256": "4543ea10bfef9e2e1615add2416cd8b3ace58e7624b2ecba7f67d6c64406c277"
+  },
+  {
+    "epoch": 3,
+    "loss": 1.7789919463603614,
+    "examples": {
+      "clean0": 3648,
+      "silence20": 896,
+      "silence40": 896,
+      "noise20": 896,
+      "noise40": 907
+    },
+    "inputs_sha256": "bd0c15ea5607b051bb0e074463b62f45623a8d19e35adb34a532aca21a5976b9"
+  },
+  {
+    "epoch": 4,
+    "loss": 1.577469880913694,
+    "examples": {
+      "clean0": 3632,
+      "silence20": 912,
+      "silence40": 896,
+      "noise20": 907,
+      "noise40": 896
+    },
+    "inputs_sha256": "c381efdc8a4ba546c8d139bf08d842834ad8c49c047c8a9668e6b8d9f9c46e9a"
+  },
+  {
+    "epoch": 5,
+    "loss": 1.4577463903957748,
+    "examples": {
+      "clean0": 3632,
+      "silence20": 912,
+      "silence40": 896,
+      "noise20": 907,
+      "noise40": 896
+    },
+    "inputs_sha256": "c607e8f19712bee511839ca95ffa5eaf1eddcf5c5b328a16f92134a77de63b1f"
+  },
+  {
+    "epoch": 6,
+    "loss": 1.3734014950354225,
+    "examples": {
+      "clean0": 3616,
+      "silence20": 896,
+      "silence40": 907,
+      "noise20": 912,
+      "noise40": 912
+    },
+    "inputs_sha256": "a3ce8349a3cb66786aca01113dae0b80e0f4c3b0f91a464a6e00e9e7eb2658f1"
+  },
+  {
+    "epoch": 7,
+    "loss": 1.3068055067703603,
+    "examples": {
+      "clean0": 3611,
+      "silence20": 912,
+      "silence40": 912,
+      "noise20": 896,
+      "noise40": 912
+    },
+    "inputs_sha256": "49a9979c0e56d0aadacf5ad0795de6607e9af86c6352c5a78c96d9089723e9ac"
+  },
+  {
+    "epoch": 8,
+    "loss": 1.2568547966301515,
+    "examples": {
+      "clean0": 3648,
+      "silence20": 896,
+      "silence40": 896,
+      "noise20": 896,
+      "noise40": 907
+    },
+    "inputs_sha256": "bd6c71b48be50dad679d8b4e9e3483d712fd0536a3ad2ca7b5c7abf169385bf7"
+  },
+  {
+    "epoch": 9,
+    "loss": 1.2113618428052402,
+    "examples": {
+      "clean0": 3616,
+      "silence20": 907,
+      "silence40": 912,
+      "noise20": 912,
+      "noise40": 896
+    },
+    "inputs_sha256": "ca51804b14afade6238de6ed3c650ed83c04cb51c1303b1d4172c28121abe42d"
+  },
+  {
+    "epoch": 10,
+    "loss": 1.175878337284453,
+    "examples": {
+      "clean0": 3616,
+      "silence20": 912,
+      "silence40": 907,
+      "noise20": 896,
+      "noise40": 912
+    },
+    "inputs_sha256": "2e72ed9ec70bd2d5e82e0fe5b03db655e5713ff70a3791cc5037da65db122296"
+  },
+  {
+    "epoch": 11,
+    "loss": 1.126795035410566,
+    "examples": {
+      "clean0": 3595,
+      "silence20": 912,
+      "silence40": 912,
+      "noise20": 912,
+      "noise40": 912
+    },
+    "inputs_sha256": "ccc0fde156e6629f6c2b09e3a1d1a118a464c4d37434be922439010e4cfcd280"
+  },
+  {
+    "epoch": 12,
+    "loss": 1.0675839128274376,
+    "examples": {
+      "clean0": 3627,
+      "silence20": 896,
+      "silence40": 912,
+      "noise20": 896,
+      "noise40": 912
+    },
+    "inputs_sha256": "24faff67097f486aa710e3641fbe575d7a2947d306edb4e7b0087ac56ee3dfa0"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "family": "gdsm_wide_scalar",
+  "seed": 42,
+  "clean_sha256": "ca4f4558bfc3da442e92eec5d750defedba288324b5d51fcf6e8792c6ac3f903",
+  "mixed_design_sha256": "29451d0083e1723b531f23c6e218cf0c791271698757113a30dd6de64b9fc446",
+  "epochs": 12,
+  "official_test": 2264,
+  "metrics": {
+    "pre": {
+      "clean_whole": 1897,
+      "clean_last20": 340,
+      "silence80": 234,
+      "noise80": 105
+    },
+    "post": {
+      "clean_whole": 1991,
+      "clean_last20": 1213,
+      "silence80": 711,
+      "noise80": 214
+    }
+  },
+  "final_sha256": "dde290c208a17c420736c68b00e85ce11d5277bfdc302a45ac09d378f4eb3efb",
+  "pre_sha256": "8f285b4648d12f78223f0749a4a85fca952f9eb854fd986d84c13478cc4e20a6",
+  "post_sha256": "0ee6fd2623b251c25dd219076dcf8fb7a4c6af94f4d2476c2097f8134479f90d"
+}

@@ -13,9 +13,9 @@ from commit_memory.vector_ops import matrix_kernel, vector_fft, VectorLMU
 D=40; HIDDEN=200; THETA=300
 
 class PixelPermission(nn.Module):
-    def __init__(self):
+    def __init__(self, d=D):
         super().__init__()
-        self.net=nn.Sequential(nn.Linear(8,32),nn.ReLU(),nn.Linear(32,2*D))
+        self.net=nn.Sequential(nn.Linear(8,32),nn.ReLU(),nn.Linear(32,2*d))
         nn.init.zeros_(self.net[-1].weight);nn.init.constant_(self.net[-1].bias,2.)
     def forward(self,x):
         f=features(x,delay(x),x.new_tensor(1.))
@@ -24,10 +24,13 @@ class PixelPermission(nn.Module):
         return ((logits>=0).to(q.dtype).detach()+q-q.detach())*(x.sum(-1,keepdim=True)>0).to(q.dtype)
 
 class PixelCell(StreamCell):
-    def __init__(self,inputs,family):
-        super().__init__(inputs,HIDDEN,D,'commit_dmp' if family=='commit' else 'dmp','zero',.02,'vector' if family=='commit' else 'scalar')
+    def __init__(self,inputs,family,hidden=HIDDEN,d=D,theta=THETA,steps=784,drive=None):
+        variant = 'commit_dmp' if family=='commit' else 'dmp'
+        if drive is None:
+            drive = 'vector' if family=='commit' else 'scalar'
+        super().__init__(inputs,hidden,d,variant,'zero',.02,drive)
         del self.bn_x
-        self.theta=THETA;self.seq_len=784
+        self.theta=theta;self.seq_len=steps
         self.A,self.B=self.stateSpaceMatrices()
         if self.drive=='vector':self.vector_input_scale.copy_(self.B[:,0]/self.initial_row_scale)
         self.H,self.fft_H=self.impulse();self.kernel_cache={};self.recurrent=False

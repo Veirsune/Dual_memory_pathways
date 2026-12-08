@@ -1,0 +1,22 @@
+{
+  "task": "shd",
+  "family": "fsnn",
+  "seed": 42,
+  "data_sha256": "dc739b38a9220098bc9ba57564fa2b5812f392471f9b51c6baba57a33b42e1f1",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 7243,
+  "valid": 913,
+  "test": 2264,
+  "parameters": 107028,
+  "microbatch": 16,
+  "gpu": "CPU",
+  "torch": "2.0.0+cpu",
+  "epochs": 200,
+  "best_epoch": 13,
+  "best_validation_correct": 580,
+  "test_correct": {
+    "clean": 1292
+  },
+  "best_sha256": "bb72bf0a22f53e04d848f0c6961f231847334285f7874d538d6456db38af6b6a",
+  "predictions_sha256": "9c8d8625c1528c32a72fe1435f8683db9b7744c7a341606bb35451dbcc400d4b"
+}

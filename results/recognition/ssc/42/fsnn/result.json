@@ -1,0 +1,23 @@
+{
+  "task": "ssc",
+  "family": "fsnn",
+  "seed": 42,
+  "data_sha256": "54dc3f5db66631d4d9fab3c7a874554f0e412468c7076251edddd18b68003733",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 75466,
+  "valid": 9981,
+  "test": 20382,
+  "parameters": 110883,
+  "microbatch": 64,
+  "gpu": "Tesla T4",
+  "torch": "2.0.0+cu118",
+  "epochs": 200,
+  "best_epoch": 46,
+  "best_validation_correct": 6535,
+  "test_correct": {
+    "clean": 12732,
+    "simultaneous_noise": 2176
+  },
+  "best_sha256": "b99c4d99b1c4f078cd0ecb701b1a77b2a60abcbf512d0ad255f42a24662f3d45",
+  "predictions_sha256": "5ef04903b20eed225ff5cdd795bf45c8654e6af40f3c861a84f597006556b723"
+}

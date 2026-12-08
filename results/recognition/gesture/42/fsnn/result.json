@@ -1,0 +1,22 @@
+{
+  "task": "gesture",
+  "family": "fsnn",
+  "seed": 42,
+  "data_sha256": "4b250cff2300bc24f9296094db1766e1294fe579053eee1766a984011ac3a91c",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 901,
+  "valid": 176,
+  "test": 264,
+  "parameters": 1070763,
+  "microbatch": 8,
+  "gpu": "Tesla T4",
+  "torch": "2.0.0+cu118",
+  "epochs": 200,
+  "best_epoch": 41,
+  "best_validation_correct": 156,
+  "test_correct": {
+    "clean": 226
+  },
+  "best_sha256": "7e8ef4721f5b9a8a8f3f0116fa2047287afb5d5e1437da712572e9d28472b2ad",
+  "predictions_sha256": "ad65c22b46c46196dc1b317f0623ba0bf2fcd34ac0741d35eb32cc6588a64164"
+}

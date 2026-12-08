@@ -1,0 +1,25 @@
+{
+  "family": "single_scalar_gate",
+  "seed": 42,
+  "clean_sha256": "d6a0c707042f27ddc3a068e13bb31d7d008977d3f4bc0db012d2d2611e0942b3",
+  "mixed_design_sha256": "29451d0083e1723b531f23c6e218cf0c791271698757113a30dd6de64b9fc446",
+  "epochs": 12,
+  "official_test": 2264,
+  "metrics": {
+    "pre": {
+      "clean_whole": 1927,
+      "clean_last20": 1061,
+      "silence80": 364,
+      "noise80": 69
+    },
+    "post": {
+      "clean_whole": 1767,
+      "clean_last20": 1502,
+      "silence80": 1152,
+      "noise80": 259
+    }
+  },
+  "final_sha256": "74757698774cfe395ae868985824d77bcf5988b0438b4f38eeb19c8955075f05",
+  "pre_sha256": "3a8e05d75f44ea93aa259e0c8ee3a82c7e0b748ac52d69d9ca300f16237d9c5f",
+  "post_sha256": "d695cd8dc96d83609352bf6949614494036ae18361a80bcbfd4abf4279e03d6d"
+}

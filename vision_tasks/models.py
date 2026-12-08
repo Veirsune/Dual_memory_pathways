@@ -17,19 +17,6 @@ def original_module(task='smnist'):
         spec.loader.exec_module(module)
     return module
 
-class SequentialClassifier(nn.Module):
-    def __init__(self, task='smnist', memory=40, theta=300, readout='mean'):
-        super().__init__()
-        self.core = original_module(task).ConvLMU2(memory, 784, theta)
-        self.readout = readout
-
-    def forward(self, x):
-        functional.reset_net(self)
-        # Original core uses squeeze(), which removes the batch axis at B=1.
-        # Preserve B while retaining the same layers, initialization and equations.
-        z = self.core.dense(self.core.forward_features(x))
-        return z.mean(1) if self.readout == 'mean' else z[:, -1]
-
 class GestureClassifier(nn.Module):
     """Paper-description reconstruction, not unpublished author code.
 
@@ -73,8 +60,3 @@ class GestureClassifier(nn.Module):
         self.lif4(self.fc2(z).transpose(0,1))
         return self.lif4.v_seq.mean(0)
 
-def build(task, memory=40, theta=300, steps=1000, family='dmp', readout='mean'):
-    if task in ('smnist','psmnist'):
-        if family != 'dmp': raise ValueError('Sequential runner currently uses original DMP')
-        return SequentialClassifier(task,memory,theta,readout)
-    return GestureClassifier(steps,memory,theta,family)

@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "n": 2264,
+  "validation_n": 913,
+  "direct_best_epoch": 187,
+  "bottleneck_best_epoch": 152,
+  "direct_valid_correct": 690,
+  "bottleneck_valid_correct": 718,
+  "direct_weights_sha256": "0941c35a46cd18628d16a5167129b1c0c244e85d7f046119222ded3e72848a32",
+  "bottleneck_weights_sha256": "5eb2de4fe90ef2f8491ad6852d583cea5c1f17a2cc5c60005f2df25369bd3a46",
+  "outcomes": {
+    "whole": {
+      "direct_correct": 1933,
+      "bottleneck_correct": 1981,
+      "bottleneck_only": 150,
+      "direct_only": 102,
+      "net": 48,
+      "delta_pp": 2.1201413427561837
+    },
+    "last20": {
+      "direct_correct": 429,
+      "bottleneck_correct": 287,
+      "bottleneck_only": 107,
+      "direct_only": 249,
+      "net": -142,
+      "delta_pp": -6.27208480565371
+    },
+    "silence80": {
+      "direct_correct": 131,
+      "bottleneck_correct": 118,
+      "bottleneck_only": 53,
+      "direct_only": 66,
+      "net": -13,
+      "delta_pp": -0.5742049469964664
+    },
+    "noise80": {
+      "direct_correct": 99,
+      "bottleneck_correct": 100,
+      "bottleneck_only": 42,
+      "direct_only": 41,
+      "net": 1,
+      "delta_pp": 0.044169611307420496
+    }
+  }
+}

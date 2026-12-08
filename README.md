@@ -1,107 +1,75 @@
-# GDSM：门控双状态记忆
+# Candidate and Stable Memory States in Spiking Neural Networks
 
-**脉冲神经网络中的候选记忆与稳定记忆**
+Can a spiking layer keep useful evidence while it processes the next input? We started with Dual Memory Pathways (DMP), which gives a layer of spiking neurons one shared slow state. We added a second state. The candidate follows the input continuously. A learned gate decides when the stable state takes a copy. We expected this separation to help the network track new evidence without losing older information.
 
-*Candidate and Stable Memory States in Spiking Neural Networks*
+This repository is the final research record. A slow pathway helped substantially on speech and sequential digits. The incremental value of a second state depended on the task, the readout time and the baseline. A gated single state matched our clean SHD result and retained more correct answers through silence. We ended the architecture investigation and are sharing the full-scale comparisons, including the results that changed our interpretation.
 
-DMP 让一层脉冲神经元共享一份输入历史。GDSM 让候选状态继续跟踪新输入，写入门决定何时更新稳定状态。神经元同时读取两份状态。
+## Recognition on five benchmarks
 
-**[下载论文 PDF](https://raw.githubusercontent.com/Veirsune/Dual_memory_pathways/main/paper/GDSM_Paper.pdf)** · **[GitHub 在线查看 PDF](paper/GDSM_Paper.pdf)** · [LaTeX 源码](paper/main.tex) · [源码包](paper/GDSM_LaTeX.zip) · [实验协议与结果](paper/evidence/) · [论文中文导读](paper/README.md)
+Each entry comes from a separate 200-epoch training run. Within each task we paired the initialization of the fast pathway, data split, batch order, optimization settings and validation rule. All runs used seed 42. FSNN retains ordinary LIF membrane dynamics. DMP has 40 shared slow coordinates per memory layer. GDSM, our candidate–stable model, has 20 candidate and 20 stable coordinates. Speech and image models use two 256-neuron hidden layers. In the gesture model only the fully connected hidden layer carries an explicit slow state.
 
+| Official test, whole-event accuracy | FSNN | DMP | GDSM | GDSM minus DMP |
+|---|---:|---:|---:|---:|
+| SHD spoken digits | 57.07% | 80.48% | 85.07% | +4.59 pp |
+| SSC spoken commands | 62.47% | 75.11% | 75.39% | +0.28 pp |
+| DVS Gesture | 85.61% | 86.74% | 86.74% | 0.00 pp |
+| Sequential MNIST | 64.55% | 98.24% | 97.75% | −0.49 pp |
+| Permuted sequential MNIST | 46.63% | 94.34% | 92.49% | −1.85 pp |
 
-在 iPad 上可用 Safari 打开 PDF 下载链接，再通过“分享 → 存储到文件”保存。
+A useful distinction emerged on SHD. With the same clean training schedule, a scalar-driven gated single state scored **85.11%**, compared with **85.07%** for the vector-driven dual state above and **85.34%** for a scalar-driven dual state. The gain over DMP alone does not identify a benefit specific to the second state. The state-coordinate budget was matched in the main table. Trainable parameters varied, for example 128,418 for DMP and 138,844 for GDSM on SHD. [Training inventory](results/training-inventory.csv)
 
-本仓库基于 Sun 等人的 [Dual Memory Pathways](https://github.com/sunpengfei1122/Dual_memory_pathways) 扩展。原作者介绍、安装说明和引用信息保存在 [README.upstream.md](README.upstream.md)，原始数据集示例仍在各自目录中。GDSM 的代码配置键沿用 `commit`，以兼容历史实验和检查点。
+## What changed our interpretation?
 
-## 代码导航
+**Adding capacity.** Holding the original 30-dimensional scalar-driven LMU intact and adding 30 stable coordinates raised clean SHD accuracy from 83.79% to 85.38%, with 15.46% more parameters. Constraining the candidate-to-stable write to rank one raised whole-word accuracy to 87.50%, while accuracy after 80 silent frames was 5.21%. A stronger SHD recipe gave a different ordering. With 30 total coordinates per layer, seed 201, data augmentation, dropout, and a fixed 200th-epoch readout, DMP scored **91.96%**, the gated single state **91.43%**, and the 15+15 rank-one dual state **89.44%**. Each comparison has its own training conditions. [Increment and rank-one results](results/shd-contrasts) · [Strong-recipe paired predictions](results/strong)
 
-| 目录 | 内容 |
-|---|---|
-| `commit_memory/` | 向量驱动、候选/稳定状态、因果门控、固定/静态/动态读取、分块推理 |
-| `infer_memory.py` | 听觉序列分类命令行接口 |
-| `large_scale/` | 全量 SSC 的 FSNN / DMP / GDSM 对照、数据准备与评估 |
-| `mnist_study/` | S-MNIST / PS-MNIST 三模型、三种子完整对照 |
-| `vision_tasks/` | DVS Gesture 数据预处理、训练、干扰评估、操作计数和 CPU 加速 |
-| `tests/` | 状态、因果性、梯度、恢复训练及视觉模型功能测试 |
-| `dmp-hw-chisel/` | 原 DMP 硬件工程、GDSM 记忆核、定点参考和 Verilator 重放 |
-| `paper/` | 论文 PDF、LaTeX、图表脚本、指标 CSV、协议和证据快照 |
+**Keeping an answer during silence.** After 12 further epochs on a common mix of clean words and words followed by interference, the scalar dual model led the scalar single model on whole-word classification, 87.77% to 78.05%. To ask what each model *kept*, we took the 767 test utterances both recognized in the last 20 frames before silence. After another 80 silent frames, the single model still recognized **515/767 (67.14%)** and the dual model **285/767 (37.16%)**. With vector drives the corresponding counts were 455/713 and 247/713. The training loss explicitly encouraged a correct terminal answer. The write gate received no noise-position labels. [Matched counts](results/retention/paired.csv)
 
-## 前面的输入怎样参与分类
+**Remembering a rule while processing new evidence.** Here the stable bank stored signed events directly and modulated the candidate readout. Six architectures were trained on the same five-vote decisions with three seeds each. In a frozen replay, a new rule had to remain available across other decisions. After 16 intervening decisions, the persistent-event model answered all eight matched rule-switch questions correctly on 41.94% of backgrounds. The three training runs scored 0%, 42.50% and 83.33%. An equally sized two-frame write control and DMP both scored 0% on this strict measure. The ordinary GRU scored 100%. When queried immediately, the short-write control led the persistent model, 95.83% to 68.89%. This supports a conditional role for persistence in this event-writing variant. The speech classifier uses a different write operation. [Per-seed answers and curves](results/rules/replay)
 
-同一套骨干和训练安排下，原事件结束时的干净分类准确率如下。S-MNIST 和 PS-MNIST 为三个训练种子的平均值，其余各行是一组配对模型。
+**Estimating a changing system through missing observations.** Eight trained models estimated position and velocity in a simulated spring–damper system. On 2,048 fresh trajectories, mean standardized squared error during gaps of 8, 16 and 32 steps was 0.2119 for DMP30, 0.2080 for a 30+30 dual state and **0.2004** for a gated single state of size 60. Lower is better. Retaining an old representation is only part of this task because the physical state keeps moving. [Independent confirmation](results/observation/comparison.csv)
 
-| 数据集 | DMP | GDSM |
-|---|---:|---:|
-| SHD | 89.80% | 90.33% |
-| SSC（200 轮干净训练） | 72.34% | 75.29% |
-| DVS Gesture | 86.74% | 86.74% |
-| S-MNIST | 94.39% | 96.42% |
-| PS-MNIST | 89.00% | 89.63% |
+## Model equations
 
-在另一个固定的 SSC 模型上，我们只在一个词的中点清空一次稳定状态。两份副本听到相同的后半段，只用后半段分数分类。保留状态认对 6,692 个词，清零认对 5,879 个词，净差 813 个。[逐例结果与实验方法](large_scale/ssc_matched200/midpoint/)
+Let $s_t$ denote an $M$-channel layer input, $N$ the number of LIF neurons and $d$ the dimension of one memory bank. All neurons in a layer share each bank. The slow state contributes an $N$-component current through a learned read matrix.
 
-干扰实验进一步比较噪声伴随动作和动作结束后出现的情况。手势的中档噪声贯穿动作时 DMP 更准，接在动作之后时 GDSM 更准。[跨任务结果](large_scale/paired_effects/REPORT.md)
+DMP uses a scalar input drive and a discretized Legendre memory update
 
-## 环境与功能检查
+$$
+x_t = \phi(w_u^\top s_t+b_u),\qquad
+h_t = \bar A h_{t-1}+\bar b\,x_t,\qquad
+I_t=W_f s_t+W_h h_t+b.
+$$
 
-已验证的研究环境为 Python 3.10、PyTorch 2.0.0、torchvision 0.15.1、SpikingJelly 0.0.0.0.14。
+Here $\phi$ is the input activation used in our implementation (ReLU). The effective read matrix absorbs any fixed read scale. In the dual model the vector projection can drive different candidate coordinates. The stable state reads the *previous* candidate. With elementwise multiplication denoted by $\odot$, the update is
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install torch==2.0.0 torchvision==0.15.1 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -r commit_memory/requirements.txt
-python -m unittest discover -s tests -v
-python -m mnist_study.verify --device cpu --output /tmp/mnist-verification.json
-```
+$$
+u_t=\phi(W_u s_t+b_u),\qquad
+p_t=\bar A p_{t-1}+\tilde b\odot u_t,
+$$
 
-GPU 环境请安装对应 CUDA 的 PyTorch/torchvision；完整 SSC/MNIST 入口的 CUDA LIF 后端还使用 CuPy（CUDA 11.x 环境可安装 `cupy-cuda11x`）。CPU 功能检查不需要 GPU。
+$$
+m_t=(1-g_t)\odot m_{t-1}+g_t\odot R p_{t-1},\qquad
+I_t=W_f s_t+W_p p_t+W_m m_t+b.
+$$
 
-## 顺序与乱序 MNIST
+$\tilde b$ is the fixed input scale used with the vector projection. $R$ is the identity for the direct write. In the rank-one control $R=ab^\top$. Each read matrix maps $d$ shared numbers to $N$ neuron currents. The gate combines current input statistics with their causal history. The clipped sigmoid is multiplied by a binary permission from the input stream. A coordinate with $g_{t,j}=0$ keeps its previous value and remains available for reading.
 
-数据准备保留固定的训练/验证划分种子 1701 和像素排列种子 1702。
+The single-state control can also close its write gate. For a candidate update $\hat h_t=\bar A h_{t-1}+B u_t$, it uses
 
-```bash
-python -m mnist_study.prepare --root data/raw-mnist --output data/mnist --download
-python -m mnist_study.run train --data data/mnist --output runs/mnist --device cuda
-python -m mnist_study.run evaluate --data data/mnist --runs runs/mnist --output runs/mnist-evaluation --device cuda
-```
+$$
+h_t=h_{t-1}+g_t\odot(\hat h_t-h_{t-1}).
+$$
 
-入口依次运行两种任务、三个模型、三个种子，每次固定 50 轮干净训练 + 12 轮混合训练。可指定 `--batch`；`--device cpu` 可用于 CPU。训练按轮数运行，运行时间由设备决定。
+For whole-event sequence classification, the objective is cross-entropy on mean output scores. In the delayed SHD comparison, the two cross-entropies on whole-sequence and final-20-frame mean scores receive equal weight. The gesture head averages its output membrane potentials. [Recognition implementation](unified_clean/model.py) · [Single-state recurrence](unified_clean/single_state.py) · [Event-writing variant](twelve_ax/event_memory.py)
 
-## 全量 SSC
+## Reproduce the results
 
-从 [Heidelberg spiking datasets](https://zenkelab.org/datasets/) 获取并解压 `ssc_train.h5`、`ssc_valid.h5`、`ssc_test.h5` 到 `data/ssc-raw/`。
+Start with the saved predictions. This command needs Python and NumPy and checks every published model file against its SHA-256 digest.
 
 ```bash
-python -m large_scale.prepare --raw data/ssc-raw --output data/ssc250
-python -m large_scale.ssc_study train --data data/ssc250 --output runs/ssc --device cuda
-python -m large_scale.ssc_study evaluate --data data/ssc250 --runs runs/ssc --output runs/ssc-evaluation --device cuda
+python verify_results.py
 ```
 
-三个模型各固定 40 轮干净训练 + 12 轮混合训练；SSC 每词直接重建为 250 帧、140 通道。
+The archive contains **57 checkpoint entries**. These represent 15 five-benchmark fits, 7 additional clean SHD controls, 6 matched SHD fine-tunes, 3 models from the strong SHD comparison (one reused DMP checkpoint), 18 rule-task fits and 8 observation-task fits. A checkpoint after fine-tuning shares its initialization with its corresponding clean fit. Each row identifies the task, seed, epoch budget, parameter count and weights. The data preparation, training and replay commands are in the reproduction guide. [Training inventory](results/training-inventory.csv) · [Reproduction guide](REPRODUCE.md)
 
-## 手势与硬件
-
-DVS Gesture 的完整准备、干净训练和混合训练命令见 [vision_tasks/README.md](vision_tasks/README.md)。硬件配置和精度契约见 [dmp-hw-chisel/COMMIT_README.md](dmp-hw-chisel/COMMIT_README.md)。
-
-已附带真实训练权重导出的定点轨迹，可在安装 Java、sbt、Verilator 和 firtool 后运行：
-
-```bash
-cd dmp-hw-chisel
-COMMIT_TRAINED_TRACE="$PWD/fixtures/trained-trace.json" bash tools/run_commit_checks.sh
-```
-
-记录中的 944 步原生 Verilator 重放，117,056 个定点值与独立参考一致。该核实现的是记忆分支；全网 MAC 统计与局部 RTL 周期分别报告。
-
-## 编译论文
-
-```bash
-cd paper
-make all
-make chinese
-# 可选：从随附 CSV 重新生成图表，然后再次编译
-python scripts/build_assets.py
-```
-
-PDF 和所有图表已经包含在仓库中；在 iPad 上直接使用页首下载链接即可。
+The DMP baseline builds on the work of Pengfei Sun, Zhe Su, Jascha Achterberg, Giacomo Indiveri, Dan F. M. Goodman and Danyal Akarca. Our gesture baseline reconstructs the architecture from the paper. The spring experiment includes the authors' MIT-licensed RKN recurrent core. [Original DMP paper](https://doi.org/10.1038/s42256-026-01255-3) · [Upstream DMP code](https://github.com/sunpengfei1122/Dual_memory_pathways) · [RKN source](https://github.com/ALRhub/rkn_share) · [RKN license](continuous_observation/rkn_share/LICENSE)

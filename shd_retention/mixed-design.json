@@ -1,0 +1,13 @@
+{
+  "families": ["dmp","single_vector_gate","gdsm","gdsm_wide_scalar"],
+  "seed": 42,
+  "epochs": 12,
+  "start": "Validation-selected clean best.pt of the same family. Fresh Adam lr=0.0003, no scheduler; final epoch 12 chosen in advance.",
+  "data": "Same clean SHD train/valid/official test. Fixed samples, order, noise inputs and batches across all four families.",
+  "training_schedule": "Every full batch of 128 has 4 clean microbatches of 16, and one each of silence20, silence40, Poisson20 and Poisson40. Condition order is shuffled per batch. The incomplete final batch follows the same shuffled schedule.",
+  "loss": "For every example, 0.5 CE(whole-sequence mean logits, word class) + 0.5 CE(last-20 mean logits, same word class). The objective and model receive no per-frame noise masks, gate targets, or boundary indices.",
+  "noise_rate_per_channel_frame": 0.125,
+  "primary_comparison": "Frozen clean epoch versus after 12 mixed epochs under identical official clean, silence80 and noise80 inputs; clean whole-word and last-20, delayed last-20.",
+  "evaluation": "Use the same 80-frame tail inputs for every arm and pre/post. Terminal 20 logits only for delayed classification. No training on L80. Clean whole-word is also scored to measure tradeoff.",
+  "interpretation": "Combines input exposure with terminal classification supervision. Does not separate those two changes. Causal separation of architecture components comes from the 200-epoch clean experiments."
+}

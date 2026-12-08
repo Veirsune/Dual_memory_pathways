@@ -1,0 +1,15 @@
+{
+  "task": "SHD clean whole-word classification (20 classes)",
+  "seed": 201,
+  "epochs": 200,
+  "primary_comparison": "dual_rank1_15_15 minus single_gate30 on 2264 official words",
+  "secondary_comparison": "both arms against the archived dmp30 final checkpoint for the same seed",
+  "slow_states_per_layer": {"dmp30": [30], "single_gate30": [30], "dual_rank1_15_15": [15, 15]},
+  "data": "archived adaptive_time, 100 frames, max over groups of 5 cochlear channels; all 8156 training utterances, no validation-based epoch selection",
+  "architecture": "140 -> 128 LIF -> 128 LIF -> 20, theta=40, dropout 0.2 between hidden layers; scalar input projection into LMU",
+  "recipe": "original minibatches of 128, random shifts of up to 12 channels, full batch backward, AdamW 0.005, weight decay 0.1, cosine to 0.00005; clean CE of whole-word mean logits",
+  "selection": "fixed final raw weights, no EMA used for predictions",
+  "pairing": "seed 201 is first archived seed, original cold backbone and scalar drive, identical order, augmentation and dropout RNG; dual uses first 15 columns of original slow read and starts its stable read at zero",
+  "gates": "original SHD local statistical gates, input-conditioned permission with exact empty-frame closure, feature scales fixed to 1 as in the previously tested gated variants",
+  "compute": "two new full fits; reuse archived dmp30 seed 201, compare separately to published three-seed reference mean"
+}

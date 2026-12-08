@@ -1,0 +1,8 @@
+# Python 3.10. Install the matching CUDA CuPy package separately for GPU training.
+torch==2.0.0
+torchvision==0.15.1
+spikingjelly==0.0.0.0.14
+numpy==1.23.0
+scipy==1.9.1
+matplotlib==3.8.4
+h5py>=3.8,<4

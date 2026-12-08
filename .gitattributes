@@ -1,2 +1,4 @@
-# Preserve evidence snapshot bytes and their recorded checksums.
-paper/evidence/** -text -whitespace
+# Preserve archived prediction bytes, checksums and training protocols on every platform.
+results/** -text
+*.pt binary
+*.npz binary

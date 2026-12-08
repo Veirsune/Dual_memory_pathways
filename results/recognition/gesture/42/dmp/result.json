@@ -1,0 +1,22 @@
+{
+  "task": "gesture",
+  "family": "dmp",
+  "seed": 42,
+  "data_sha256": "4b250cff2300bc24f9296094db1766e1294fe579053eee1766a984011ac3a91c",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 901,
+  "valid": 176,
+  "test": 264,
+  "parameters": 1085356,
+  "microbatch": 8,
+  "gpu": "Tesla T4",
+  "torch": "2.0.0+cu118",
+  "epochs": 200,
+  "best_epoch": 65,
+  "best_validation_correct": 159,
+  "test_correct": {
+    "clean": 229
+  },
+  "best_sha256": "fa21f490c320ac1a5e6dca0ce9db155304951a6903fac7798eecf534f447fb59",
+  "predictions_sha256": "a54a8bb8809ac2fc6b3c5c2bd00568f38fdc0da251a8692ce572f25b52740b1d"
+}

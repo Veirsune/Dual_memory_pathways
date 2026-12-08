@@ -1,0 +1,18 @@
+{
+  "family": "dual30",
+  "seed": 42,
+  "device": "cuda",
+  "parameters": 34336,
+  "lif_state": 256,
+  "slow_state": 120,
+  "gate_history": 10,
+  "output_filter": 4,
+  "persistent_state": 390,
+  "protocol_sha256": "49e60fe51bf5be2719dfee2f2d76eb910882385217bf2028bd6efc16f0c20eb3",
+  "train_sha256": "10f74cccc40c14457e000e64e3a3a6cfa5f6186a1c0f8f6c3463e71a5f4e765f",
+  "epochs": 80,
+  "best_epoch": 79,
+  "best_validation_mse": 0.09808953292667866,
+  "training_seconds": 66.51646253500007,
+  "invocation_seconds": 66.7449255250001
+}

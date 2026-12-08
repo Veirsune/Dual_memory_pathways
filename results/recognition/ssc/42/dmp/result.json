@@ -1,0 +1,23 @@
+{
+  "task": "ssc",
+  "family": "dmp",
+  "seed": 42,
+  "data_sha256": "54dc3f5db66631d4d9fab3c7a874554f0e412468c7076251edddd18b68003733",
+  "protocol_sha256": "c0d4011fdfc9c6eb3301427484471bbfeec53339f0a1702b077bd43199568684",
+  "train": 75466,
+  "valid": 9981,
+  "test": 20382,
+  "parameters": 132273,
+  "microbatch": 64,
+  "gpu": "Tesla T4",
+  "torch": "2.0.0+cu118",
+  "epochs": 200,
+  "best_epoch": 31,
+  "best_validation_correct": 7638,
+  "test_correct": {
+    "clean": 15309,
+    "simultaneous_noise": 2429
+  },
+  "best_sha256": "2d975e4d0e643592fda337dbcb9b90f02bed2c839b08ed1f4c9835df3d363ba3",
+  "predictions_sha256": "cf33d4a1e6b1da7bdb1a6b22c1b10c61fa0500dcaef65eec4915d30a9ad7563e"
+}

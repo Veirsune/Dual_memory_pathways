@@ -1,0 +1,18 @@
+{
+  "family": "single60",
+  "seed": 42,
+  "device": "cpu",
+  "parameters": 34996,
+  "lif_state": 256,
+  "slow_state": 120,
+  "gate_history": 10,
+  "output_filter": 4,
+  "persistent_state": 390,
+  "protocol_sha256": "49e60fe51bf5be2719dfee2f2d76eb910882385217bf2028bd6efc16f0c20eb3",
+  "train_sha256": "10f74cccc40c14457e000e64e3a3a6cfa5f6186a1c0f8f6c3463e71a5f4e765f",
+  "epochs": 80,
+  "best_epoch": 76,
+  "best_validation_mse": 0.09350839629769325,
+  "training_seconds": 560.7504134469984,
+  "invocation_seconds": 561.041865143
+}

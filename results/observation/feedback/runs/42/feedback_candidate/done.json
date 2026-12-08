@@ -1,0 +1,20 @@
+{
+  "family": "feedback_candidate",
+  "seed": 42,
+  "device": "cpu",
+  "parameters": 36136,
+  "lif_state": 256,
+  "slow_state": 120,
+  "gate_history": 10,
+  "output_filter": 4,
+  "persistent_state": 390,
+  "transition_feedback": "candidate",
+  "added_feedback_parameters": 1800,
+  "protocol_sha256": "e4709ba1c96eebe41e6b6de89d397e7b6d20a0058f4c5dbfbf34c2f5cc13277d",
+  "train_sha256": "10f74cccc40c14457e000e64e3a3a6cfa5f6186a1c0f8f6c3463e71a5f4e765f",
+  "epochs": 80,
+  "best_epoch": 80,
+  "best_validation_mse": 0.09840988740324974,
+  "training_seconds": 542.6710305309985,
+  "invocation_seconds": 542.928819581
+}
